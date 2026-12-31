@@ -383,6 +383,15 @@
  {"note": 46, "from": "היה ליה", "to": "הוה ליה", "why": "read on the scan"},
  {"note": 46, "from": "(עדניך: כל", "to": "(עדניך): כל", "why": "read on the scan"}
 ],
+"13@1-15": [
+ {"note": 40, "from": "יוסי גלילאי", "to": "יוסי גליליא", "why": "read on the scan"},
+ {"para": 12, "from": "Ninive ist", "to": "Niniwe ist", "why": "read on the scan"}
+],
+"13@16-29": [
+ {"note": 83, "from": "אצטגנינום", "to": "אצטגנינוס", "why": "read on the scan"},
+ {"note": 83, "from": "אצטגניני", "to": "אצטגוני", "why": "read on the scan"},
+ {"note": 9, "from": "דִבֵּר", "to": "דִבֶּר", "why": "read on the scan"}
+],
 "14@1-13": [
  {"note": 2, "from": "zum Hause 'R. Chama", "to": "zum Hause R. Chama", "why": "read on the scan"},
  {"note": 19, "from": "Sentenz[?]", "to": "Sentenz", "why": "read on the scan"},
@@ -392,6 +401,9 @@
  {"note": 47, "from": "כך נסתכלתי", "to": "בך נסתכלתי", "why": "read on the scan"},
  {"note": 66, "from": "ואינה יודעת מה", "to": "ואינה יודעה מה", "why": "read on the scan"},
  {"note": 11, "from": "למרקולים", "to": "למרקוליס", "why": "read on the scan"}
+],
+"14@14-24": [
+ {"note": 70, "from": "der Andere: מתוך", "to": "der Andere; מתוך", "why": "read on the scan"}
 ],
 "16": [
  {"note": 13, "from": "התניה", "to": "חתניה", "why": "read on the scan", "all": true},
