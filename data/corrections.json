@@ -727,5 +727,61 @@
  {"note": 19, "from": "חמזיקין[?]", "to": "חמזיקין", "why": "read on the scan"},
  {"note": 27, "from": "c. 83[?]", "to": "c. 83", "why": "read on the scan"},
  {"note": 35, "from": "סעודה[?]", "to": "סעודה", "why": "read on the scan"}
+],
+"30@1-18": [
+ {"note": 20, "from": "here:352_7", "to": "here:352_2", "why": "by the sense"},
+ {"note": 28, "from": "אתיבון ח', מתיבין חברייא,", "to": "מתיבין חברייא, אתיבון ח',", "why": "read on the scan"},
+ {"note": 29, "from": "תכסים", "to": "תכסיס", "why": "read on the scan"},
+ {"note": 42, "from": "יצר סמוך דחהו. erklären", "to": "דחהו יצר סמוך. erklären", "why": "read on the scan"},
+ {"note": 43, "from": "statt תינוק: תינוק שהוא עולה לחדשיו שכלו לו חדשיו", "to": "statt תינוק שהוא עולה לחדשיו: תינוק שכלו לו חדשיו", "why": "read on the scan"},
+ {"note": 47, "from": "Krispedai</i>[?]", "to": "Kruspedai</i>", "why": "read on the scan"},
+ {"note": 53, "from": "(l.[?] שתי", "to": "(I שתי", "why": "read on the scan"},
+ {"note": 58, "from": "בורא אני", "to": "בורא אנו", "why": "read on the scan"},
+ {"note": 66, "from": "טִ[?]", "to": "טִ", "why": "read on the scan"}
+],
+"30@19-28": [
+ {"para": 7, "from": "ראה מה בים[?]", "to": "ראה מה ביב", "why": "read on the scan"},
+ {"para": 7, "from": "γαρίσμη[?]", "to": "γαρίσμη", "why": "read on the scan"},
+ {"note": 37, "from": "ייחנן[?]", "to": "יוחנן", "why": "read on the scan"},
+ {"para": 9, "from": "תְּפָרֹס[?]", "to": "תִּפְרֹס", "why": "read on the scan"},
+ {"para": 9, "from": "נְגְזָר=פְּרָס[?]", "to": "פָּרֻס=נִגְזָר", "why": "read on the scan"},
+ {"note": 44, "from": "statt ר' פנחס הכהן ב\"ח l. ר' יצחק הכהן בן חמא", "to": "statt ר' יצחק הכהן בן חמא l. ר' פנחס הכהן ב\"ח", "why": "read on the scan"},
+ {"note": 60, "from": "Ukbar's", "to": "Ukbai's", "why": "read on the scan"},
+ {"note": 34, "from": "רְמָּה", "to": "רִמָּה", "why": "read on the scan"},
+ {"note": 55, "from": "עֹצֶם", "to": "עוֹצֶם", "why": "read on the scan"}
+],
+"30@29-42": [
+ {"para": 3, "from": "שוכו", "to": "שׂוכו", "why": "read on the scan"},
+ {"note": 40, "from": "של עבירות", "to": "של עברות", "why": "read on the scan"},
+ {"note": 68, "from": "מְעַדֵּן", "to": "מְעַדַּן", "why": "read on the scan"},
+ {"note": 69, "from": "כינה ג'", "to": "כינה נ'", "why": "read on the scan"},
+ {"note": 69, "from": "פיקה ג'", "to": "פיקה נ'", "why": "read on the scan"}
+],
+"31@1-20": [
+ {"para": 6, "from": "geändertem", "to": "gerändertem", "why": "read on the scan"},
+ {"note": 92, "from": "ברר[?] in Piel", "to": "ברר in Piel", "why": "read on the scan"},
+ {"note": 99, "from": "S. 357[?], Anm. 2", "to": "S. 357, Anm. 2", "why": "read on the scan"}
+],
+"31@21-28": [
+ {"para": 3, "from": "(תְּבוּאָתָה)", "to": "(תְּבוּאָתָהּ)", "why": "read on the scan"},
+ {"para": 5, "from": "תְּבוּאָתוֹ gelesen", "to": "תְבוּאָתוֹ gelesen", "why": "read on the scan"},
+ {"para": 5, "from": "יְחֻתַּן[?]", "to": "יְחֻתַּן", "why": "read on the scan"},
+ {"note": 7, "from": "כָּאֵחַד[?]", "to": "כָּאחֵד", "why": "read on the scan"},
+ {"note": 43, "from": "ארכיסטים", "to": "ארכיסטיס", "why": "read on the scan"},
+ {"note": 43, "from": "ארכיסטירם", "to": "ארכיסטירס", "why": "read on the scan"},
+ {"note": 46, "from": "איסטרטליטים", "to": "איסטרטליטיס", "why": "read on the scan"},
+ {"note": 63, "from": "ולהדך[?]", "to": "ולהדך", "why": "read on the scan"}
+],
+"31@29-39": [
+ {"note": 5, "from": "dem Koheletverse", "to": "dem Kohelethverse", "why": "read on the scan"},
+ {"note": 16, "from": "גוֹלים", "to": "גוֹלִים", "why": "read on the scan"},
+ {"para": 10, "from": "עָלוֹ", "to": "עָלוּ", "why": "read on the scan"}
+],
+"32@1-11": [
+ {"note": 27, "from": "לכאן ותלמודו", "to": "לכאן ולמודו", "why": "read on the scan"}
+],
+"32@12-20": [
+ {"para": 3, "from": "מִמֵתִים [?] l.", "to": "מִמֲתִים l.", "why": "read on the scan"},
+ {"note": 60, "from": "שישבו [?] לברר", "to": "שישבו לברר", "why": "read on the scan"}
 ]
 }
