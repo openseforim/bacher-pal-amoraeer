@@ -540,5 +540,23 @@
  {"para": 1, "from": "עֻלָהּ[?] = עֹלָה", "to": "עולה = עוֹלָה", "why": "read on the scan"},
  {"note": 39, "from": "דברי[?]", "to": "דברי", "why": "read on the scan"},
  {"para": 2, "from": "שכו (nicht", "to": "שׂכו (nicht", "why": "read on the scan"}
+],
+"26@1-9": [
+ {"note": 32, "from": "Belegevrs[?]", "to": "Belegevrs", "why": "read on the scan"},
+ {"note": 33, "from": "את יחידיי", "to": "יחידיי את", "why": "read on the scan"},
+ {"note": 47, "from": "Gen. r. l.[?] 63", "to": "Gen. r. l. 63", "why": "read on the scan"},
+ {"note": 48, "from": "גידראי", "to": "גידדאי", "why": "read on the scan"},
+ {"note": 59, "from": "ליתי רב הונה", "to": "ליתי רב חונה", "why": "read on the scan"},
+ {"note": 59, "from": "מטות רב הונה", "to": "מטות רב חונה", "why": "read on the scan"},
+ {"note": 56, "from": "יוסה, יסא, איסי", "to": "יוסה, יסא, יסא, איסי", "why": "read on the scan"}
+],
+"26@10-21": [
+ {"para": 2, "from": "12^{156_6}))", "to": "12^{156_6})", "why": "read on the scan"},
+ {"note": 22, "from": "hat ר' אמי als Autor", "to": "hat ר' אסי als Autor", "why": "read on the scan"}
+],
+"26@22-32": [
+ {"note": 15, "from": "שיש להן זרבוביות", "to": "שיש לה זרבוביות", "why": "read on the scan"},
+ {"note": 32, "from": "ar. אזר", "to": "ar. אזד", "why": "read on the scan"},
+ {"para": 8, "from": "קרצי", "to": "קרצו", "why": "read on the scan"}
 ]
 }

@@ -24,6 +24,7 @@ JOIN = {(3, 8), (6, 13), (5, 23), (9, 22), (11, 4), (11, 13), (11, 117), (12, 5)
         (37, 8), (38, 22), (44, 7), (45, 8), (48, 17), (48, 25), (50, 33), (51, 11), (56, 17), (57, 4), (57, 169), (57, 186), (58, 94)}   # (section, paragraph): the digital text begins a paragraph where only a page begins (no indent on the scan)
 DOUBLE = {11: 55, 12: 1, 37: 1, 41: 1, 58: 1}    # section -> first paragraph where "^{205_1}))" of the digital text gets one bracket (before: the pieces have the fix as a doubt)
 FRONT = {1: "VII", 22: "V", 36: "VII"}
+NOTE_178_6 = "Gen. r. c. 6, Koh. r. zu 3, 2: ר' (נתן) כהן אחוי דר' חייא בר אבא, in der Parallelstelle, j. Sabbath 5 b, bloß ר' כהן אחוי..., ebenso in Esther r. zu 1, 1. Der Name כהן als Personenname kömmt auch sonst vor, häufiger seine aramäische Form כהנא. Das von mir in Klammern gesetzte נתן in Gen. r. scheint aus einer verdorbenen Dittographie des Namens כהן entstanden zu sein. Wäre die Leseart ursprünglich, so müßte es heißen: ר' נתן הכהן. In der That fehlt, wie mir auf Anfrage J. <i>Theodor</i> mittheilt, נתן in den Handschriften, die er zu seiner in Vorbereitung befindlichen Ausgabe des Gen. r. benützt hat."
 PAGE = re.compile(r"\[(?:I{2,3}, )?S\. ([\dIVX]+)\]")
 
 
@@ -49,6 +50,8 @@ def itkin() -> dict:
     for n in "34":
         assert out[57][k].count(f"{SUP}{n}</sup>") == 1
         out[57][k] = out[57][k].replace(f"{SUP}{n}</sup>", f"{SUP}{n}b</sup>")
+    k = next(i for i, x in enumerate(out[27]) if x.startswith("Ein Bruder Chija b. Abba's hieß <i>Kohen</i>, der einmal"))       # p. 178, note 6: in the print, with no call; the digital text lacks it
+    out[27][k] = out[27][k].replace("<i>Kohen</i>", f"<i>Kohen</i>{SUP}6</sup>{NOTE}{NOTE_178_6}</i>", 1)
     return out
 
 
