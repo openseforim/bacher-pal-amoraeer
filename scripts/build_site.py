@@ -152,7 +152,7 @@ their versions. The German text stands beside an English translation. The work c
                 items.append({"href": p["file"] if p["done"] else "", "n": c["n"], "title": f'{" · ".join(q.get("all", [q["en"]]))} <span class="cnt">{count}</span>'})
             groups.append({"title": f"Volume {'I' * vol}", "desc": VOLUMES[vol], "open": any(p["done"] for p in self.layout if p["vol"] == vol), "sections": [{"label": None, "items": items}]})
         done, whole = len(self.pages), len(self.layout)
-        note = "" if done == whole else f"{done} of {whole} pages are translated. About {self.percent()}% of the work is done, counted in words."
+        note = "" if done == whole else f"{done} of {whole} sections are translated. About {self.percent()}% of the work is done, counted in words."
         contents = re.sub(r'<a href="">(.*?)</a>', r'<span class="todo">\1</span>', toc.render(groups, extras=("Lists", self.LISTS), note=note))
         about = '<p class="about-link"><a href="background.html">Background for the reader →</a></p>\n' if (self.root / "BACKGROUND.md").exists() else ""
         self.write("index.html", f"{self.AUTHOR}, {self.GERMAN}: German and English", self.HOME.format(about=about, contents=contents))
