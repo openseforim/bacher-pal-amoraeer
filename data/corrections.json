@@ -1,4 +1,8 @@
 {
+"1": [
+ {"para": 11, "from": "Antor[?]", "to": "Antor", "why": "read on the scan"},
+ {"para": 11, "from": "Wortes[?]", "to": "Wortes", "why": "read on the scan"}
+],
 "2@1-13": [
  {"note": 3, "from": "ר׳ חנינא בר חמא יספל עמכם", "to": "יטפל עמכם ר׳ חנינא בר חמא", "why": "read on the scan"},
  {"note": 22, "from": "בשלה מגלת", "to": "בטלה מגלת", "why": "read on the scan"},
@@ -405,10 +409,54 @@
 "14@14-24": [
  {"note": 70, "from": "der Andere: מתוך", "to": "der Andere; מתוך", "why": "read on the scan"}
 ],
+"15@1-12": [
+ {"note": 4, "from": "הלל עלה מבבל על ג' דברים", "to": "על ג' דברים עלה הלל מבבל", "why": "read on the scan"},
+ {"note": 46, "from": "מאנניות (= מנגניות", "to": "מאגניות (= מגניות", "why": "read on the scan"}
+],
+"15@13-24": [
+ {"note": 6, "from": "mit שׂ [?] (vgl.", "to": "mit שׁ (vgl.", "why": "read on the scan"},
+ {"note": 42, "from": "<i>Nach-</i> <i>man</i>'s", "to": "<i>Nachman</i>'s", "why": "read on the scan"},
+ {"note": 48, "from": "Propaganda = Predigt", "to": "Propaganda-Predigt", "why": "read on the scan"}
+],
+"15@25-36": [
+ {"para": 7, "from": "Jes. 14, 4. מרהבה", "to": "Jes. 14, 4. מדהבה", "why": "read on the scan"},
+ {"note": 56, "from": "χαρχήσιον", "to": "καρχήσιον", "why": "read on the scan"},
+ {"note": 7, "from": "ומכנים דיורין", "to": "ומכניס דיורין", "why": "by the sense"},
+ {"note": 56, "from": "κέρχος.", "to": "κέρκος.", "why": "read on the scan"},
+ {"note": 65, "from": "וזרעו נכשו [כיסחו עידרו]", "to": "וזרעו [נכשו כיסחו עידרו]", "why": "read on the scan"},
+ {"note": 73, "from": "עַבֵּר", "to": "עַבּר", "why": "read on the scan"}
+],
+"15@37-39": [
+ {"note": 6, "from": "<i>Chija b. Abba</i> aus <i>Jafo</i>", "to": "<i>Chija b. Adda</i> aus <i>Jafo</i>", "why": "read on the scan"},
+ {"note": 18, "from": "רוח הקדש לנשנש", "to": "רוח הקדש לגשגש", "why": "read on the scan"},
+ {"note": 18, "from": "לנשנש ist die Widergabe", "to": "לגשגש ist die Widergabe", "why": "read on the scan"},
+ {"note": 38, "from": "לפנים (מסמבטיון)", "to": "לפנים מסמבטיון)", "why": "read on the scan"},
+ {"note": 44, "from": "/ וי על דמטא", "to": "/ ווי על דמטא", "why": "read on the scan"},
+ {"note": 44, "from": "הוויתון", "to": "הוייתון", "why": "read on the scan"}
+],
+"15@40-47": [
+ {"para": 4, "from": "כְּרֻבָּם", "to": "כְרַבָּם", "why": "read on the scan"},
+ {"note": 31, "from": "[וקלאניה?]", "to": "[וקלאניה]?", "why": "read on the scan"},
+ {"note": 48, "from": "aus שרף", "to": "aus שׂרף", "why": "read on the scan"},
+ {"note": 48, "from": "הדם ist Esther", "to": "הדס ist Esther", "why": "read on the scan"},
+ {"note": 53, "from": "זה דור דורשיו", "to": "זה דור ודורשיו", "why": "read on the scan"},
+ {"note": 70, "from": "סנקדתדרום", "to": "סנקדתדרוס", "why": "read on the scan"}
+],
+"15@48-59": [
+ {"note": 18, "from": "אנדיקום", "to": "אגדיקוס", "why": "read on the scan"},
+ {"note": 18, "from": "אבגוסטום", "to": "אבגוסטוס", "why": "read on the scan"},
+ {"note": 24, "from": "Σώτρ[?]", "to": "Σώτρ", "why": "read on the scan"},
+ {"note": 29, "from": "Namen: (ר׳ אלעזר", "to": "Namen: ר׳ אלעזר", "why": "read on the scan"},
+ {"note": 19, "from": "נש יהוין", "to": "נש יהויין", "why": "read on the scan"}
+],
 "16": [
  {"note": 13, "from": "התניה", "to": "חתניה", "why": "read on the scan", "all": true},
  {"note": 18, "from": "Tanch. B. בראש' 7", "to": "Tanch. B. ברא' 7", "why": "read on the scan"},
  {"note": 27, "from": "משני הת'", "to": "משנ' הת'", "why": "read on the scan"},
  {"para": 6, "from": "מַטּוֹתָיו", "to": "מַטוֹתיו", "why": "read on the scan"}
+],
+"17": [
+ {"para": 4, "from": "ר' אבמכים", "to": "ר' אבמכיס", "why": "read on the scan"},
+ {"para": 7, "from": "תימא בר פפיים", "to": "תימא בר פפייס", "why": "read on the scan"}
 ]
 }

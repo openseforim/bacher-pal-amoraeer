@@ -1,0 +1,498 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": "VII",
+   "sec": 1,
+   "para": 1,
+   "text": "<b>Vorwort.</b>"
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "Die palästinensischen Amoräer sind die unmittelbaren Nachfolger der Tannaiten; sie sind die letzten Glieder einer langen Kette, welche ununterbrochen bis zu den Begründern der Schriftgelehrsamkeit in Palästina in den Anfängen des zweiten Tempels zurückreicht."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "Während für das babylonische Judenthum der Beginn der Amoräerzeit zugleich den Anfang des eigentlich geschichtlichen Daseins bedeutet und die von den Amoräern begründeten Schulen Babyloniens auch späterhin Mittelpunkt der jüdischen Lehre blieben, zehrten die Amoräerschulen Palästinas gleichsam das Erbe einer großen Vergangenheit auf und ihre Wirksamkeit erscheint wie die letzte Kundgebung des im Judenthum Palästina's zur Entwicklung und Reife gelangten geistigen Lebens."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "In Wirklichkeit unterscheidet die Amoräer Palästina's von ihren Vorgängern, den Tannaiten nur die veränderte Stellung zu der religionsgesetzlichen (halachischen) Traditionslehre."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "Das Studium der letzteren hatte mit der Mischna Jehuda's I eine feste Grundlage gewonnen, deren Autorität in Palästina ebenso anerkannt wurde, wie in Babylonien, die hier wie dort zum hauptsächlichen Gegenstande der Gesetzesforschung, zur vornehmlichsten Quelle der Gesetzesnormirung wurde."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "Die Lehrer des heiligen Landes kamen in dasselbe Verhältniß der Abhängigkeit von ihren Vorgängern, den Tannaiten, wie die Lehrer des Ostens, welche aus dieser Abhängigkeit einen großen Theil ihrer Autorität schöpften."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "Aber dieses Verhältniß der Abhängigkeit, in welchem die palästinensischen Amoräer in der Halacha zu den Tannaiten stehen, der Charakter des Epigonenthums, welcher ihnen auf diesem Gebiete zukömmt, machte sich keineswegs auch auf dem Gebiete der Agada geltend."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 3,
+   "text": "Es liegt zwar in der Natur der Sache, daß auch hier Spuren der Abhängigkeit von den tannaitischen Autoritäten merkbar werden, daß die agadische Hinterlassenschaft der Letzteren großen Einfluß übte, aber die Freiheit des Gedankens, die Beweglichkeit und Ungefesseltheit der Methode, die unerschöpfliche Fülle des Stoffes, welche der Agada ihren eigenthümlichen Reiz verleihen, behielten ihre Triebkraft in ungeschwächtem Maaße fort, und auf dem Gebiete der Agada kann das Jahrhundert nach Abschluß der Mischna, nicht nur was den Reichthum des uns erhaltenen Materials und die Menge der in Betracht kommenden Persönlichkeiten betrifft, sondern auch hinsichtlich der Selbständigkeit und Ursprünglichkeit des Inhaltes kühnlich dem Jahrhunderte vor Abschluß der Mischna angereiht werden."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 3,
+   "text": "Der Unterschied zwischen Tannaiten und Amoräern fällt eigentlich für die Agada hinweg; die unter dem Gesammtnamen Agada auf uns gekommenen Erzeugnisse Beider tragen in Inhalt und Form denselben Charakter."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 3,
+   "text": "Deshalb ist die Darstellung der <abbr t=\"W. Bacher, Die Agada der palästinensischen Amoräer, Bd. I–III (Straßburg 1892–1899)\">Agada der palästinensischen Amoräer</abbr>, welche ich mit dem vorliegenden Bande begonnen habe, die einfache Fortsetzung der die „Agada der Tannaiten“ behandelnden zwei Bände (Straßburg, 1884 und 1890); auch gilt, was über die Ziele und die leitenden Gesichtspunkte meiner Arbeit in der Einleitung zu der beiden Werken vorangegangenen „<abbr t=\"W. Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878)\">Agada der babylonischen Amoräer</abbr>“ gesagt ist (Straßburg 1878), ebenso von dem hiemit begonnenen, umfangreichsten und abschließenden Theile der Arbeit."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "Doch kann ich nicht umhin, auch hier nochmals zu betonen, daß ich keine <i>Geschichte der Agada</i> zu geben beabsichtigte, die Manche in meiner Arbeit gesucht und vermißt haben, sondern allerdings eine wichtige, vielleicht grundlegende Vorarbeit zu einer solchen."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "Indem ich zum ersten Male an die Aufgabe gieng, die Agada der einzelnen Tannaiten und Amoräer vorzuführen, hätte ich die Lösung dieser Aufgabe nur erschwert und verwickelt, wenn ich ihre Grenzen ausgedehnt und innerhalb der chronologisch aneinander gereihten Abschnitte über die Urheber der Agada auch die Entwickelung der agadischen Methode und der agadischen Stoffe während der behandelten Jahrhunderte zur Darstellung zu bringen versucht hätte."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "Ein solcher Versuch hätte schon deshalb mißlingen müssen, weil die mit dem Namen der Urheber überlieferten Agadasätze für die erwähnte Darstellung nicht genügend und dazu die agadische Litteratur in [p. IX] ihrem ganzen Umfange heranzuziehen gewesen wäre."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "Eine solche Erweiterung des Stoffes hätte den Rahmen meiner Arbeit gesprengt und diese ihrem ursprünglichen Ziele entfremdet."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "Mir galt und gilt es zunächst, die Geistesarbeit der Agadisten, so weit wir ihre Namen erwähnt und so weit wir ihre Aussprüche an ihre Namen geknüpft finden, in einzelnen Abschnitten darzulegen und was von Jedem bisher über ein weites Litteraturgebiet zerstreut war, zu einem nach Möglichkeit abgerundeten Ganzen zu vereinigen."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "Durch diese erstmalige Feststellung des noch auffindbaren agadischen Nachlasses der verschiedenen Tannaiten und Amoräer sollte ein gleichsam intimerer Einblick in die Gedankenwelt dieser Männer, der führenden Geister des Judenthums durch eine Reihe von Jahrhunderten, gewährt, ihre Individualität genauer umgränzt, ihr Antheil an dem Wachsthum der agadischen Litteratur nachgewiesen werden."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "Aber indem die Darstellung chronologisch verfährt und indem sie auch auf das gegenseitige Verhältniß der Agadisten hinweist, ergiebt sich von selbst ihr Nutzen für die angedeutete Geschichte der Agada."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "Jedoch erhellt aus ihr auch die Thatsache, daß man auf die noch zu lösende Aufgabe, nämlich den Nachweis der Entwicklung der Agada und der Stufen und Epochen innerhalb derselben, keine zu sehr gespannten Hoffnungen setzen dürfe."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "Wenn wir die von mir dargestellten Jahrhunderte die geschichtliche Zeit der Agada, die ihr vorangegangene Epoche die vorgeschichtliche Zeit nennen, so können wir die Behauptung wagen, daß nicht nur die Elemente des eigenthümlichen — durchaus auf dem Grunde der Schriftauslegung ruhenden — geistigen Hervorbringens, welches als Agada bezeichnet wird, aus der vorgeschichtlichen Zeit stammen, sondern daß auch die Entwicklung dieser Elemente zu den charakteristischen Besonderheiten der Agada bereits in jener Zeit in bedeutendem Maaße vorgeschritten war."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "Sowol was die Methode ihrer Schriftauslegung, als was die in ihr behandelten Stoffe betrifft, tritt uns die Agada gleich zu Beginn der historischen Zeit auf einer solchen Stufe der Entwicklung entgegen, daß es sich im weitern Verlaufe dieser Zeit, bei den auf einander folgenden Agadistengeschlechtern, zumeist um Anwendung der schon traditionell gewordenen Methode, um Behandlung der ebenfalls traditionell gewordenen Stoffe handelt und eher von einer Erweiterung und Vermehrung, als von einer Fortentwicklung der Agada gesprochen werden kann."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 5,
+   "text": "Freilich gilt dies bloß bis zu einer gewissen Grenze, und so lange die Agada das Erzeugniß lebendiger und stets sich erneuender Geistesthätigkeit und noch nicht bloß litterarisches Erbe der Vergangenheit war, mußte sie aus den inneren Triebkräften dieser Thätigkeit sich fortwährend verjüngende Lebenskraft schöpfen und diese nicht nur in äußerlicher Vermehrung, sondern auch in reicherer innerer Entfaltung der verschiedenen Elemente ihres Inhaltes bewähren."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 5,
+   "text": "Und daß gerade in dem ersten Jahrhundert nach Abschluß der Mischna, dem dieser und der nächste Band gewidmet sein soll, die Agada der palästinensischen Lehrer sich die alte und ungeschwächte Lebenskraft und Selbstständigkeit bewahrte, zeigt die stattliche Reihe von Namen, welche die Ueberschriften der Capitel meines Werkes bilden."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 6,
+   "text": "In dem gegenwärtigen <i>ersten Bande</i>, welcher bis Jochanans Tod reicht und in dem <i>zweiten Bande</i>, welcher den Ausgang des dritten und den Anfang des vierten Jahrhunderts umfassen soll, erscheinen als Träger der palästinensischen Agada die gefeiertesten Gesetzeslehrer, die Koryphäen der Halacha, aber neben ihnen und dann immer mehr in den Vordergrund tretend die vorzugsweise so zu nennenden Agadisten, welche von der Blüthe dieser Art des geistigen Schaffens und seiner Anziehungskraft und Beliebtheit in der Zeit des beginnenden Verfalles der palästinensischen Schulen Zeugniß ablegen."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 6,
+   "text": "Im vierten nachchristlichen Jahrhunderte, nachdem das erste Jahrhundert der Amoräerzeit vorüber war, erscheinen die eigentlichen Epigonen der Agada, die letzten mit Namen bekannten Urheber der agadischen Litteratur, noch immer fruchtbar und productiv, aber von geringerer Selbstständigkeit und vor Allem bestrebt, die Aussprüche der Früheren zu tradiren und wol auch schon zu sammeln."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 6,
+   "text": "Hauptsächlich von diesen wird der <i>dritte Band</i> dieses Werkes handeln."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 6,
+   "text": "Erst mit den hier kurz gekennzeichneten Epigonen, den letzten palästinensischen Amoräern, deren Namen uns überliefert sind, ist die lebendig producirende Kraft der alten Agada erschöpft und es folgt die Zeit der namenlosen Agadisten, welche die Hinterlassenschaft der Alten sorgfältig sammeln und hüten und deren Thätigkeit wir die verschiedenen, zum Theil nur in späteren Bearbeitungen erhaltenen Werke des agadischen Midrasch verdanken."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 6,
+   "text": "Es ist kein Zufall, daß wir nach dem durch den Abschluß des [p. XI] jerusalemischen Talmuds bezeichneten Schlusse der Amoräerzeit, vom fünften Jahrhundert an, keinen palästinensischen Agadisten mit Namen erwähnt finden, obgleich die Midraschwerke, in denen die Agada der Palästinenser ihrer Hauptmasse nach niedergelegt ist, zum größten Theile nach dem fünften Jahrhunderte geschrieben sind und zumeist Palästina zur Heimat haben."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 6,
+   "text": "Es war eben für die agadische Hervorbringung die Zeit der Selbstständigkeit, der selbstbewußten Lebenskraft vorbei und die Agadisten der nachamoräischen Zeit, Meister wie Schüler, hielten es wol für ihre Pflicht, die Aussprüche der Früheren noch weiterhin mit dem Namen der Urheber zu bewahren, aber nicht für ihr Recht, die eigenen Namen neben die der verehrten Altvorderen zu stellen."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 6,
+   "text": "Man kann nach dieser Richtung hin in einem gewissen Sinne auch von einem Abschluß des agadischen Midrasch sprechen, wie man einen Abschluß des Talmuds kennt, obgleich litteraturgeschichtlich die Production der hieher gehörigen Werke noch ein halbes Jahrtausend und darüber gedauert hat."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 6,
+   "text": "Eine Geschichte der Agada, welche trotz der ihr entgegenstehenden Hindernisse dennoch möglich ist, wird die hier gegebenen Andeutungen des Näheren auszuführen haben."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 7,
+   "text": "Was die Behandlung des Stoffes in den einzelnen Capiteln meines Werkes betrifft, so habe ich das in der „Agada der Tannaiten“ befolgte Verfahren beibehalten."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 7,
+   "text": "Der jedes Capitel einleitende Abschnitt über das Leben, die Wirksamkeit und namentlich die persönlichen Beziehungen des betreffenden Agadisten benützt hier das vorhandene Material vollständiger und eingehender, als das bei den Tannaiten der Fall war, weil das Leben der palästinensischen Amoräer bisher in geringerem Maaße bearbeitet ist, als das der Tannaiten."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 7,
+   "text": "Auch hier habe ich die halachischen Meinungen der einzelnen Autoren nicht zu ihrer Charakteristik herangezogen und verweise dafür ein für alle Mal auf Weiß’ vortreffliche „Geschichte der jüd. Tradition“ (III. Band), in welcher auch der Agada genügende Aufmerksamkeit gewidmet ist."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 7,
+   "text": "Doch darf nicht außer Acht gelassen werden, daß es vor Allem die nichthalachischen Aussprüche sind, in denen die Eigenthümlichkeiten der Tannaiten und Amoräer zu Tage treten und die für die Erkenntniß ihrer Persönlichkeit als maaßgebend betrachtet werden können, weil in der Halacha die größere Gebundenheit hinsichtlich des Inhaltes und hinsichtlich der Methode [p. XII] und auch die Natur der Gegenstände selbst die Persönlichkeit der einzelnen Autoren mehr in den Hintergrund treten lassen und die Verschiedenheit der Persönlichkeiten sich mehr innerhalb eines umgrenzten Gebietes abstracter Begriffe als — wie das bei der Agada der Fall ist — in der warmen Lebensluft der unbeengten Gefühlswelt und auf dem Grunde individuell verschiedenartiger Neigungen und Meinungen geltend macht."
+  },
+  {
+   "type": "body",
+   "page": "XII",
+   "sec": 1,
+   "para": 7,
+   "text": "Die Weltansicht, die Lebensanschauungen der alten jüdischen Lehrer lehrt uns ihre Agada kennen."
+  },
+  {
+   "type": "body",
+   "page": "XII",
+   "sec": 1,
+   "para": 7,
+   "text": "Ihre hieher gehörigen Aussprüche gestatten uns allein einen Einblick in ihre Gesinnung, in ihr Denken und Fühlen: sei es daß diese Aussprüche Lehren der Frömmigkeit und des sittlichen Wollens und Handelns in Form von Sentenzen und Sprüchen kleiden; oder daß in ihnen die unerschöpflichen Themata des religiösen und nationalen Empfindens und Nachdenkens, die Gotteslehre und ihr Studium, das Gebet, die Gebote, der Beruf Israels, sein Verhältniß zu Gott, die Stellung Israels unter den Völkern, sein Leiden und Kämpfen in Vergangenheit und Gegenwart, seine Hoffnungen für die Zukunft, von immer neuen Seiten, mit immer neuen Wendungen betrachtet und erörtert werden; oder daß sie die göttliche Weltregierung, das Walten und die Wunder Gottes in der Schöpfung und in der Menschenwelt, die Geheimnisse der Vorsehung, der Gerechtigkeit und Liebe Gottes und die Geheimnisse der letzten Dinge, der Belohnung und Bestrafung, der kommenden Welt, des Völkergerichtes und des Völkerfriedens zum Gegenstande haben; oder sei es, daß sie den geschichtlichen Inhalt der heiligen Schrift erweitern und vertiefen, die Erzählungen und Personen der biblischen Vorzeit in den farbenreichen Schimmer der Dichtung hüllen; oder daß einfache Erklärung oder sinnvolle Ausdeutung und Anwendung einzelner Stellen der heiligen Schrift den Gegenstand der Aussprüche bildet."
+  },
+  {
+   "type": "body",
+   "page": "XII",
+   "sec": 1,
+   "para": 7,
+   "text": "Was immer innerhalb des im Vorstehenden nur mangelhaft umschriebenen weiten Gebietes der Agada im Namen eines bestimmten Autors überliefert ist, kann als Strich zu dem Bilde betrachtet werden, das wir uns von seiner geistigen Individualität zu machen unternehmen."
+  },
+  {
+   "type": "body",
+   "page": "XII",
+   "sec": 1,
+   "para": 8,
+   "text": "Aber wenn es der Zweck meiner Arbeit auch vor Allem ist, die auf dem Gebiete der agadischen Production aufgetretenen Individualitäten in ihrer Verschiedenheit nachzuweisen und Jedem der Agadisten das Seine zuzuerkennen, so ergiebt sich als natürlicher [p. XIII] Nebenzweck und in gewisser Hinsicht als das wichtigere Resultat meiner Darstellung die Möglichkeit, aus ihr die Agada selbst nach ihrer Eigenthümlichkeit und Mannigfaltigkeit in ursprünglicher, aber auch dem unmittelbaren Verständnisse entgegenkommender Form und in großen, übersichtlich geordneten Stoffmassen kennen zu lernen."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 8,
+   "text": "Weder eine bloße Uebersetzung des agadischen Schriftthums, noch nach verschiedenen Gesichtspunkten gemachte Auszüge aus ihm sind meines Erachtens so geeignet in das Innere des in ihm zu Tage tretenden Geistes einzuführen, wie die hier gebotene Bearbeitung."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 8,
+   "text": "Die „große Unbefangenheit“, welche dieser von einem verehrungswürdigen Beurtheiler nachgerühmt wird (Deutsche Litteraturzeitung, 1891, 663), ist die natürliche Folge meines Bestrebens, die einzelnen Aussprüche der Agadisten möglichst rein, möglichst im Zusammenhange mit ihrem eigenen Gedankenkreise wiederzugeben."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 8,
+   "text": "Auch das unserem heutigen Denken Fernliegendste, Fremdartigste hat in dieser Darstellung volles Recht, zur Geltung zu kommen, und den ursprünglichen, einfachen Sinn eines Ausspruches darf keine harmonisirende oder apologetische Nebenrücksicht verdunkeln."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 8,
+   "text": "Obwol ich die Agadasätze nur selten in wörtlicher Uebersetzung gebe, weil eine solche oft zu umständlich, oft ohne Erläuterung nicht zu verstehen wäre, war ich doch vor Allem bemüht, auch in der freieren Wiedergabe selbst stylistische Eigenthümlichkeiten des Originales, besonders aber die bibelexegetische Begründung des Gedankens deutlich erkennen zu lassen."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 9,
+   "text": "Dem zuletzt erwähnten Momente, der bibelexegetischen Seite der Agada, muß bei ihrem Studium die größte Bedeutung zuerkannt, niemals außer Acht zu lassende Aufmerksamkeit gewidmet werden."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 9,
+   "text": "Denn Agada ist vor Allem Schriftauslegung, wie auch ihr meist mißverstandener Name anzeigt."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 9,
+   "text": "Dieser Name, eigentlich Haggada, gehört, wie ich an einem anderen Orte ausführlich darlege (Jewish Quarterly Review, IV. Jahrgang), zu der ältesten Terminologie der palästinensischen Exegese und bedeutet zunächst den nicht auf den ersten Blick zu erkennenden, aber durch die Schriftforschung ermittelten, aus dem Text sich ergebenden Sinn des Bibelwortes (הגדה nomen actionis zu der Redensart מגיד הכתוב)."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 9,
+   "text": "Und Schriftauslegung war und blieb die Agada auch in dem weiteren Sinne des Wortes, denn was immer ihren Inhalt bilden möge, nie oder fast nie fehlt [p. XIV] die Anknüpfung desselben an das Bibelwort; zu einem beträchtlichen Theile aber ist sie nichts anderes als Bibelerklärung selbst, von der einfachen Feststellung dessen, was irgend ein einzelnes Wort bedeutet, bis zur gekünsteltsten, alle Nuancen des Textes zur Ermittlung des in ihm verborgenen Sinnes benützenden, homiletischen Ausdeutung."
+  },
+  {
+   "type": "body",
+   "page": "XIV",
+   "sec": 1,
+   "para": 9,
+   "text": "Und das ist es eigentlich, wodurch das agadische Schriftthum und die in ihm niedergelegte Gedankenarbeit so einzigartig in der Geschichte des menschlichen Geistes dasteht: es giebt in der Agada, also in der neben der halachischen Production einzigen Hervorbringung des jüdischen Geistes aus einer langen Reihe von Jahrhunderten, im Grunde nur eine Form des Denkens, die Schriftauslegung."
+  },
+  {
+   "type": "body",
+   "page": "XIV",
+   "sec": 1,
+   "para": 9,
+   "text": "Ob nun die Auslegung des Bibelwortes erst den Gedankeninhalt erzeugt, oder ob der Gedanke seine adaequate Begründung in dem ausgelegten Bibelworte findet, immer erscheint die Auslegung als die naturwüchsige Form des Gedankens, und so innig ist die Verknüpfung zwischen Form und Inhalt, daß dieser ohne jene sozusagen keine Berechtigung hat."
+  },
+  {
+   "type": "body",
+   "page": "XIV",
+   "sec": 1,
+   "para": 9,
+   "text": "Wie sehr dies zutrifft, sieht man z. B. an den in den Capiteln dieses Werkes immer in erster Reihe behandelten Sentenzen und Sprüchen, unter denen sich nur äußerst selten solche finden, die von keiner biblischen Begründung begleitet sind."
+  },
+  {
+   "type": "body",
+   "page": "XIV",
+   "sec": 1,
+   "para": 10,
+   "text": "Für die Würdigung und richtige Auffassung der Agada ist noch eine andere Erwägung von großer Wichtigkeit."
+  },
+  {
+   "type": "body",
+   "page": "XIV",
+   "sec": 1,
+   "para": 10,
+   "text": "Die Agada war einem langen Zeitabschnitte die einzige Aeußerung der in Israel nach Ausdruck ringenden dichterischen Gaben."
+  },
+  {
+   "type": "body",
+   "page": "XIV",
+   "sec": 1,
+   "para": 10,
+   "text": "In den Jahrhunderten zwischen den letzten Ausläufern der biblischen Poesie und zwischen den Anfängen der neuhebräischen Dichtung des Mittelalters haben das dichterische Empfinden und die dichterische Einbildungskraft, welche der jüdischen Volksseele doch unstreitig auch in diesen Jahrhunderten innewohnten, keine poetischen Erzeugnisse im engeren Sinne des Wortes hervorgerufen — wenn man von den Sprüchen der Todtenklagendichter und von einzelnen Gebeten absieht —; aber die Agadisten kann man getrost auch als die Dichter dieses Zeitraumes betrachten: viele ihrer Aussprüche zeigen solche Tiefe und Wärme der Empfindung, solchen Schwung der Gedanken, solche Kühnheit der Einbildungskraft, solche Kraft des Ausdruckes, solche Anschaulichkeit der Bilder, daß sie in diesen Eigenschaften, welche [p. XV] den wahren Gehalt aller Poesie ausmachen, es getrost mit den Erzeugnissen der Dichtkunst anderer Zeiten und Völker aufnehmen können."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 10,
+   "text": "Diese, wenn man so sagen darf, immanente Poesie der Agada bestimmt oft den eigenartigen Charakter ihrer Aussprüche und nicht selten war es die Verkennung dieser Thatsache, was zu irrigem oder mangelhaftem Verständnisse der Agada geführt hat."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 11,
+   "text": "Nur noch eine allgemeine Bemerkung stehe hier, über die äußere Gestalt der agadischen Litteratur, welche auch auf die äußere Gestalt meines Werkes von notwendigem Einfluß war."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 11,
+   "text": "Diese Litteratur tritt uns in einzelnen Aussprüchen entgegen, was, wie ich schon früher in den Vorbemerkungen zur <abbr t=\"W. Bacher, Die Agada der babylonischen Amoräer (Straßburg 1878)\">Agada der babylonischen Amoräer</abbr> erwähnt habe, die natürliche Folge ihrer Entstehung aus mündlicher Ueberlieferung und ihres wesentlichen Inhaltes, der Auslegung einzelner Bibelstellen ist."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 11,
+   "text": "Bei der durch keine in den Quellen selbst vorhandene Rücksicht gebundenen Zusammenstellung der zu jedem agadischen Antor gehörigen Aussprüche, wie sie in den Capiteln dieses Wortes geboten wird, waren nur einige aus ihrem Gedankeninhalte sich ergebende Gesichtspunkte maaßgebend, wobei Capitel von größerem Umfange natürlich eine reichere Gliederung des Stoffes gestatteten."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 11,
+   "text": "Alles, was nicht unter den sachlichen Rubriken unterzubringen war, findet sich, nach der Reihenfolge der biblischen Schriften geordnet, unter den Ueberschriften Exegetisches und Homiletisches."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 11,
+   "text": "Es liegt aber in der Natur des Gegenstandes, daß auch in die letzteren zwei Rubriken — die selbst von einander nicht immer streng gesondert sind — Vieles aufgenommen ist, was auch bei einer oder der anderen der sachlichen Rubriken hätte Platz finden können, sowie daß die Aussprüche der sachlichen Abschnitte fast alle auch exegetischen oder homiletischen Charakters sind."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 12,
+   "text": "Was den vorliegenden Band betrifft, so sind in demselben diejenigen palästinensischen Amoräer behandelt, die man als die erste und zweite Generation der Amoräer zu bezeichnen pflegt."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 12,
+   "text": "Nur Eleazar b. Pedath, den man noch zur zweiten Generation rechnen kann, sowie mehrere Agadisten der ersten Amoräerzeit, von denen nur eine geringe Anzahl von Aussprüchen erhalten ist, sind für den folgenden Band geblieben."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 12,
+   "text": "Im Anhange gebe ich eine Ergänzung zu dem Hauptcapitel der Einleitung in den jerusalemischen Talmud von meinem verewigten Lehrer, <i>Z. Frankel</i>."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 12,
+   "text": "Außer dem Register [p. XVI] der Amoräer und Tannaiten habe ich schon diesem ersten Bande, dem die beiden anderen vielleicht erst nach geraumer Zeit werden folgen können, das Sachregister beigegeben."
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 13,
+   "text": "* * *"
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 14,
+   "text": "Zum Schlusse sei es mir noch gestattet, darauf hinzuweisen, daß ich meine Darstellung der <abbr t=\"W. Bacher, Die Agada der palästinensischen Amoräer, Bd. I–III (Straßburg 1892–1899)\">Agada der palästinensischen Amoräer</abbr> gerne auch als Beitrag zur Geschichte des Landes betrachtet sähe, in dem die hier vorgeführten Männer lebten und wirkten."
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 14,
+   "text": "Sie waren die letzten Häupter und Lehrer des Judenthums in seinem Heimatslande, welches nach ihnen für immer aufhörte, dem Israel der Diaspora als geistiger Mittelpunkt zu dienen."
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 14,
+   "text": "Je spärlicher die Angaben über die äußeren Schicksale des palästinensischen Judenthums in der Amoräerzeit sind, um so reicher fließen die Quellen über sein inneres Leben, sein Denken und Empfinden."
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 14,
+   "text": "Indem hier seine Vertreter und geistigen Führer auf Grund eines beträchtlichen Theiles ihres litterarischen Nachlasses gekennzeichnet werden, gewinnt die Vorstellung von den inneren Zuständen und geistigen Bestrebungen eines großen, und zwar des angestammten Theiles der palästinensischen Bevölkerung neuen Inhalt."
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 14,
+   "text": "Meine Arbeit kann denn als Beitrag zur Ausführung eines Gedankens gelten, den zu verwirklichen eines der gehaltvollsten und anregendsten Werke unserer neueren jüdischen Litteratur, <i>Joseph Derenbourg</i>’s „Versuch über die Geschichte Palästina’s nach den Talmuden und den anderen rabbinischen Quellen“, begonnen hat."
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 14,
+   "text": "Dem verehrten und in der Vollkraft eines gottbegnadeten Alters schaffenden Verfasser des genannten Werkes bringe zu seinem achtzigsten Geburtstage meine Arbeit über die palästinensischen Amoräer den Dank für die Belehrung und Anregung, die ich wie so viele Andere aus den Früchten seiner wissenschaftlichen Thätigkeit schöpfte, aber auch den Dank für die Freundschaft, mit der er mich auszeichnet und der mich zu erfreuen mir noch lange vergönnt sein möge!"
+  },
+  {
+   "type": "heading",
+   "page": "XVI",
+   "sec": 1,
+   "para": 15,
+   "text": "<b>W. Bacher.</b>"
+  }
+ ],
+ "notes": [],
+ "meta": {
+  "section": "1"
+ }
+}

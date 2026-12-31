@@ -1,0 +1,130 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": "V",
+   "sec": 22,
+   "para": 1,
+   "text": "<b>Preface</b>"
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 22,
+   "para": 2,
+   "text": "The abundance of aggadic material{tn:a} treated in the present volume is attached to the names of only a few authors."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 22,
+   "para": 2,
+   "text": "The men who bear these names are the most important representatives of scriptural learning in Palestine around the turn from the third century to the fourth."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 22,
+   "para": 2,
+   "text": "The teachers of the law and the heads of schools who came from the school of Yoḥanan are, it is true, also among them. But in the foreground are the aggadists in the narrower sense, above all two men who rival the great master of Tiberias in the fertility and variety of their aggadic production: Isaac and Levi."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 22,
+   "para": 2,
+   "text": "Their legacy takes up almost half of the whole volume."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 22,
+   "para": 2,
+   "text": "In them the creative power of the aggadah reached, in a certain sense, its high point; after them, the tradition knows no name as important as theirs."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 22,
+   "para": 2,
+   "text": "So many of their sayings have come down to posterity with their names attached. This fact alone may be taken as proof of the esteem and reverence that the bearers of the aggadic tradition and the authors of the aggadic works had for them."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 22,
+   "para": 2,
+   "text": "But the fact can also be explained in part by another circumstance: the generation that followed Isaac and Levi saw an almost more meritorious task in preserving, collecting and handing down aggadic sayings than in adding to the aggadic material independently."
+  },
+  {
+   "type": "body",
+   "page": "V",
+   "sec": 22,
+   "para": 2,
+   "text": "With the disciples of Isaac and Levi began the time of the epigones, the transmitters and collectors. Yet a number of more important [p. VI] aggadists, who are not without independence either, still stand out among them."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 22,
+   "para": 2,
+   "text": "With them the third volume is to conclude my account of the aggadah of the Amoraim of the Land of Israel."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 22,
+   "para": 2,
+   "text": "It will also present a number of minor authors who by their date would have belonged in the present volume or the first, as well as those Amoraim of Palestine whose time could not be determined exactly."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 22,
+   "para": 3,
+   "text": "I have nothing to add here to the introductory remarks in the preface to the first volume."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 22,
+   "para": 3,
+   "text": "By and large, the division of the material in the individual chapters that I have used so far could be kept here too, since it follows naturally from the content of the aggadah itself."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 22,
+   "para": 3,
+   "text": "In the notes I have cited the first volume as I, without its title, and <i>Die Agada der Tannaiten</i> and <i>Die Agada der babylonischen Amoräer</i> with easily recognizable abbreviations.{tn:b}"
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 22,
+   "para": 3,
+   "text": "To the references to Midrash Rabbah I have added, where I found it necessary, the paragraph numbers of the Vilna edition."
+  },
+  {
+   "type": "body",
+   "page": "VI",
+   "sec": 22,
+   "para": 4,
+   "text": "It only remains for me to express my sincere thanks to the Central Committee of the Alliance Israélite Universelle in Paris and to the board of trustees of the Zunz Foundation in Berlin for the subsidies with which they helped me in the printing of this volume and of the first."
+  }
+ ],
+ "notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "<i>Aggadah</i> is the nonlegal part of rabbinic teaching, as distinct from <i>halakhah</i>, the law. The Amoraim, named below, are the sages of the Talmud."
+  },
+  {
+   "id": "b",
+   "text": "In this translation the first volume is cited as \"vol. I,\" and the titles of the two other works are written out."
+  }
+ ],
+ "meta": {
+  "section": "22"
+ }
+}

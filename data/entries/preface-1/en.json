@@ -1,0 +1,512 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": "VII",
+   "sec": 1,
+   "para": 1,
+   "text": "<b>Preface</b>"
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "The Amoraim of the Land of Israel are the immediate successors of the Tannaim.{tn:a} They are the last links in a long chain that reaches back without a break to the founders of scriptural learning in Palestine, at the beginnings of the Second Temple."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "For Babylonian Jewry, the beginning of the amoraic period was also the beginning of its historical existence proper, and the schools that the Amoraim founded in Babylonia remained the center of Jewish teaching in later times too. The amoraic schools of Palestine, by contrast, were consuming, as it were, the inheritance of a great past. Their work appears as the last manifestation of the intellectual life that had developed and ripened among the Jews of Palestine."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "In reality, only one thing distinguishes the Amoraim of Palestine from their predecessors, the Tannaim: their changed position toward the traditional teaching on religious law (halakhah)."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "The study of halakhah had gained a firm foundation in the Mishnah of Judah I. Its authority was recognized in Palestine just as it was in Babylonia, and in both lands it became the main subject of legal study and the foremost source for determining the law."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "The teachers of the Holy Land came to depend on their predecessors, the Tannaim, in the same way as the teachers of the East, who drew a large part of their own authority from this dependence."
+  },
+  {
+   "type": "body",
+   "page": "VII",
+   "sec": 1,
+   "para": 2,
+   "text": "In halakhah, the Amoraim of the Land of Israel stand in this relationship of dependence on the Tannaim, and in this field they have the character of epigones.{tn:b} But in the field of aggadah neither the dependence nor this character made itself felt at all."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 3,
+   "text": "It is, of course, in the nature of things that here too traces of dependence on the tannaitic authorities can be noticed, and that their aggadic legacy exercised a great influence. But the freedom of thought, the flexible and unfettered method and the inexhaustible abundance of material that give the aggadah its distinctive charm kept their driving force undiminished. In the field of aggadah, the century after the completion of the Mishnah can boldly be placed beside the century before it. This is true not only of the wealth of the material that has come down to us and the number of personalities involved, but also of the independence and originality of the content."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 3,
+   "text": "For the aggadah, the distinction between Tannaim and Amoraim really falls away. What both produced has come down to us under the common name of aggadah, and it bears the same character in content and form."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 3,
+   "text": "My account of the aggadah of the Amoraim of the Land of Israel, which I have begun with the present volume, is therefore simply the continuation of the two volumes of <i>Die Agada der Tannaiten</i> (Strasbourg, 1884 and 1890). Both works were preceded by <i>Die Agada der babylonischen Amoräer</i> (Strasbourg, 1878). What I said in its introduction about the aims and guiding principles of my work applies equally to the part that begins here, the most extensive one and the last."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "Yet I cannot refrain from stressing here once more that I did not intend to give a <i>history of the aggadah</i>, which some have looked for in my work and found missing. What I did intend was an important, perhaps fundamental, preliminary work for such a history."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "I was undertaking for the first time the task of presenting the aggadah of the individual Tannaim and Amoraim. I would only have made this task more difficult and more complicated if I had extended its limits and if, within the chronologically ordered sections on the authors of the aggadah, I had also tried to describe how the aggadic method and the aggadic subjects developed during the centuries treated."
+  },
+  {
+   "type": "body",
+   "page": "VIII",
+   "sec": 1,
+   "para": 4,
+   "text": "Such an attempt would have been bound to fail for this reason alone: the aggadic sayings that are transmitted with the names of their authors are not sufficient for a description of this kind, and it would also have been necessary to draw on the aggadic literature in [p. IX] its entirety."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "To extend the material in this way would have burst the framework of my work and estranged it from its original aim."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "My first concern was, and is, to set out in separate sections the intellectual work of the aggadists, as far as we find their names mentioned and their sayings attached to their names, and to unite what had until now been scattered for each of them over a wide field of literature into as rounded a whole as possible."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "In this way the aggadic legacy of the various Tannaim and Amoraim, as far as it can still be found, was to be established for the first time. The aim was to give a more intimate insight, as it were, into the world of thought of these men, the leading minds of Judaism through a series of centuries; to define their individuality more precisely; and to show their share in the growth of aggadic literature."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "But because the account proceeds chronologically and also points out how the aggadists are related to one another, its usefulness for the history of the aggadah mentioned above is self-evident."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "Yet it also makes one fact clear: we should not set our hopes too high for the task that still remains, namely to demonstrate the development of the aggadah and the stages and epochs within it."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "Let us call the centuries that I have described the historical period of the aggadah, and the epoch that preceded it the prehistoric period. We can then venture the following claim about the distinctive intellectual creation, resting entirely on the interpretation of Scripture, that is known as aggadah. Not only do its elements come from the prehistoric period; the development of these elements into the characteristic features of the aggadah was also already considerably advanced at that time."
+  },
+  {
+   "type": "body",
+   "page": "IX",
+   "sec": 1,
+   "para": 4,
+   "text": "At the very beginning of the historical period, the aggadah meets us at such a stage of development, both in its method of interpreting Scripture and in the subjects it treats, that in the further course of this period the successive generations of aggadists were for the most part applying a method that had already become traditional and treating subjects that had likewise become traditional. We can therefore speak of an expansion and increase of the aggadah rather than of its further development."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 5,
+   "text": "Of course, this holds only up to a certain limit. As long as the aggadah was the product of a living and constantly self-renewing activity of the mind, and not yet merely a literary inheritance from the past, it had to draw a continually rejuvenated vitality from the inner driving forces of this activity. And it had to prove this vitality not only by outward increase but also by a richer inner unfolding of the various elements of its content."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 5,
+   "text": "It was precisely in the first century after the completion of the Mishnah, to which this volume and the next are to be devoted, that the aggadah of the teachers of the Land of Israel preserved its old and undiminished vitality and independence. This is shown by the imposing series of names that form the chapter headings of my work."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 6,
+   "text": "The present <i>first volume</i> extends to the death of Yoḥanan; the <i>second volume</i> is to cover the end of the third century and the beginning of the fourth. In both, the bearers of the aggadah of the Land of Israel are the most celebrated teachers of the law, the luminaries of halakhah. But beside them, and then coming more and more to the fore, appear the men who deserve the name of aggadists above all others. They testify to the flowering of this kind of intellectual creation, and to its attraction and popularity, at the time when the schools of the Land of Israel were beginning to decline."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 6,
+   "text": "In the fourth century CE, when the first century of the amoraic period was over, the true epigones of the aggadah appear, the last authors of aggadic literature who are known by name. They are still fertile and productive, but less independent, and they strive above all to transmit the sayings of their predecessors, and probably already to collect them as well."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 6,
+   "text": "The <i>third volume</i> of this work will deal mainly with them."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 6,
+   "text": "Only with the epigones briefly characterized here, the last Amoraim of the Land of Israel whose names have been handed down to us, is the living, productive power of the old aggadah exhausted. There follows the time of the nameless aggadists, who carefully collect and guard the legacy of the ancients. To their activity we owe the various works of aggadic midrash, some of which are preserved only in later adaptations."
+  },
+  {
+   "type": "body",
+   "page": "X",
+   "sec": 1,
+   "para": 6,
+   "text": "The end of the amoraic period is marked by the completion of the [p. XI] Yerushalmi. It is no accident that after it, from the fifth century on, we find no aggadist of the Land of Israel mentioned by name, although the midrashic works in which the main body of the aggadah of the Land of Israel is set down were for the most part written after the fifth century, and most of them have their home in Palestine."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 6,
+   "text": "For aggadic creation, the time of independence, of self-confident vitality, was simply over. The aggadists of the post-amoraic period, masters and disciples alike, did consider it their duty to go on preserving the sayings of their predecessors with the names of the authors, but they did not consider it their right to place their own names beside those of the revered ancients."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 6,
+   "text": "In this respect we can also speak, in a certain sense, of a completion of the aggadic midrash, just as we know a completion of the Talmud, although in terms of literary history the production of works of this kind lasted for another half millennium and more."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 6,
+   "text": "A history of the aggadah is possible in spite of the obstacles that stand in its way, and it will have to work out in detail the suggestions given here."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 7,
+   "text": "In treating the material in the individual chapters of my work, I have kept to the procedure that I followed in <i>Die Agada der Tannaiten</i>."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 7,
+   "text": "Each chapter opens with a section on the life, the work and especially the personal relations of the aggadist in question. Here this section uses the available material more fully and in more detail than was the case for the Tannaim, because the lives of the Amoraim of the Land of Israel have so far been studied less than those of the Tannaim."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 7,
+   "text": "Here too I have not drawn on the halakhic opinions of the individual authors to characterize them. For these I refer once and for all to Weiss's excellent <i>Geschichte der jüdischen Tradition</i> [<i>Dor Dor ve-Dorshav</i>] (vol. III), which also gives sufficient attention to the aggadah."
+  },
+  {
+   "type": "body",
+   "page": "XI",
+   "sec": 1,
+   "para": 7,
+   "text": "But one thing must not be overlooked: it is above all in the nonhalakhic sayings that the distinctive traits of the Tannaim and Amoraim come to light, and it is these sayings that can be considered decisive for our knowledge of their personality. For in halakhah, the stricter constraints on content and method, [p. XII] and also the nature of the subjects themselves, make the personality of the individual authors recede more into the background. There the differences between personalities assert themselves more within a limited field of abstract concepts. In the aggadah they do so in the warm, living air of an unconfined world of feeling, and on the basis of individually different inclinations and opinions."
+  },
+  {
+   "type": "body",
+   "page": "XII",
+   "sec": 1,
+   "para": 7,
+   "text": "It is their aggadah that acquaints us with the world view and the outlook on life of the ancient Jewish teachers."
+  },
+  {
+   "type": "body",
+   "page": "XII",
+   "sec": 1,
+   "para": 7,
+   "text": "Only their sayings of this kind give us an insight into their convictions, their thinking and their feeling. Some of them clothe teachings of piety and of moral will and action in the form of maxims and sayings. Others consider and discuss, from ever new sides and with ever new turns of phrase, the inexhaustible themes of religious and national feeling and reflection: the Torah and its study, prayer, the commandments, the calling of Israel, its relationship to God, its position among the nations, its suffering and struggles in past and present, its hopes for the future. Others have as their subject the divine government of the world, God's rule and his wonders in creation and in the human world, the mysteries of providence and of God's justice and love, and the mysteries of the last things: of reward and punishment, of the world to come, of the judgment of the nations and of peace among the nations. Still others expand and deepen the historical content of Holy Scripture and wrap the stories and persons of the biblical past in the colorful shimmer of poetry. And in others the subject is the simple explanation, or the meaningful interpretation and application, of individual passages of Holy Scripture."
+  },
+  {
+   "type": "body",
+   "page": "XII",
+   "sec": 1,
+   "para": 7,
+   "text": "The wide field of the aggadah is only inadequately outlined in what I have just said. Whatever is transmitted within it in the name of a particular author can be regarded as a stroke in the picture that we undertake to form of his intellectual individuality."
+  },
+  {
+   "type": "body",
+   "page": "XII",
+   "sec": 1,
+   "para": 8,
+   "text": "The purpose of my work is above all to show the diversity of the individual personalities who appeared in the field of aggadic creation, and to give each aggadist his due. But my account also has a natural [p. XIII] secondary purpose, which in a certain respect is its more important result: it makes it possible to become acquainted with the aggadah itself, in its distinctive character and its variety, in a form that is original but also lends itself to immediate understanding, and in large, clearly arranged bodies of material."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 8,
+   "text": "Neither a mere translation of aggadic literature nor excerpts from it, made from various points of view, are in my opinion as well suited as the treatment offered here to lead the reader into the heart of the spirit that comes to light in it."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 8,
+   "text": "A reviewer whom I revere has praised the \"great impartiality\" of this treatment (<i>Deutsche Litteraturzeitung</i>, 1891, 663). This is the natural consequence of my effort to render the individual sayings of the aggadists as purely as possible and, as far as possible, in the context of their own circle of ideas."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 8,
+   "text": "Even what is most remote from our present-day thinking, and most foreign to it, has every right to be heard in this account, and no secondary consideration, whether harmonizing or apologetic, may obscure the original, simple meaning of a saying."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 8,
+   "text": "I give the aggadic sayings only rarely in a literal translation, because such a translation would often be too cumbersome and often could not be understood without explanation. But in the freer rendering, too, I have tried above all to let even stylistic peculiarities of the original show clearly, and especially the way in which the thought is based on biblical exegesis."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 9,
+   "text": "In the study of the aggadah, the greatest importance must be attached to this last element, its side as biblical exegesis, and we must never lose sight of it."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 9,
+   "text": "For aggadah is above all the interpretation of Scripture, as its name, which is usually misunderstood, also indicates."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 9,
+   "text": "This name, properly <i>haggadah</i>, belongs to the oldest terminology of the exegesis of the Land of Israel, as I explain in detail elsewhere (<i>Jewish Quarterly Review</i>, vol. IV). It means first of all the sense of the biblical word that cannot be recognized at first sight but that emerges from the text and is discovered by the study of Scripture (הגדה is the <i>nomen actionis</i> [noun of action] of the expression מגיד הכתוב [Scripture indicates])."
+  },
+  {
+   "type": "body",
+   "page": "XIII",
+   "sec": 1,
+   "para": 9,
+   "text": "And in the wider sense of the word, too, the aggadah was and remained the interpretation of Scripture. For whatever its content may be, it is never, or almost never, without [p. XIV] a connection to the words of the Bible. To a considerable extent, moreover, it is nothing other than biblical explanation itself, from the simple statement of what some individual word means to the most artificial homiletic interpretation, which uses every nuance of the text to discover the meaning hidden in it."
+  },
+  {
+   "type": "body",
+   "page": "XIV",
+   "sec": 1,
+   "para": 9,
+   "text": "And this is really what gives aggadic literature, and the work of thought set down in it, so unique a place in the history of the human mind. The aggadah is, beside the halakhic production, the only creation of the Jewish mind from a long series of centuries, and in it there is basically only one form of thought: the interpretation of Scripture."
+  },
+  {
+   "type": "body",
+   "page": "XIV",
+   "sec": 1,
+   "para": 9,
+   "text": "Sometimes the interpretation of the biblical word first produces the thought; sometimes the thought finds its adequate basis in the biblical word that is interpreted. In either case the interpretation appears as the natural form of the thought. The connection between form and content is so close that the content has, so to speak, no justification without the form."
+  },
+  {
+   "type": "body",
+   "page": "XIV",
+   "sec": 1,
+   "para": 9,
+   "text": "How true this is can be seen, for example, in the maxims and sayings, which are always treated first in the chapters of this work. Only extremely rarely do we find any among them that are not accompanied by a biblical basis."
+  },
+  {
+   "type": "body",
+   "page": "XIV",
+   "sec": 1,
+   "para": 10,
+   "text": "Another consideration, too, is of great importance for appreciating the aggadah and understanding it correctly."
+  },
+  {
+   "type": "body",
+   "page": "XIV",
+   "sec": 1,
+   "para": 10,
+   "text": "For a long period the aggadah was the only outlet for the poetic gifts that were struggling for expression in Israel."
+  },
+  {
+   "type": "body",
+   "page": "XIV",
+   "sec": 1,
+   "para": 10,
+   "text": "In the centuries between the last offshoots of biblical poetry and the beginnings of the new Hebrew poetry of the Middle Ages, poetic feeling and poetic imagination indisputably still dwelt in the soul of the Jewish people. Yet they brought forth no poetic works in the narrower sense of the word, apart from the sayings of the poets who composed laments for the dead and from individual prayers. But we can safely regard the aggadists as the poets of this period too. Many of their sayings show such depth and warmth of feeling, such verve of thought, such boldness of imagination, such power of expression and such vividness of imagery that in these qualities, which [p. XV] make up the true substance of all poetry, they can safely hold their own against the poetry of other times and peoples."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 10,
+   "text": "This immanent poetry of the aggadah, if we may call it that, often determines the distinctive character of its sayings. Not infrequently it was the failure to recognize this fact that led to a mistaken or inadequate understanding of the aggadah."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 11,
+   "text": "Only one more general remark should be made here. It concerns the outward form of aggadic literature, which necessarily influenced the outward form of my work too."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 11,
+   "text": "This literature comes to us in individual sayings. As I already mentioned in the preliminary remarks to <i>Die Agada der babylonischen Amoräer</i>, this is the natural consequence of its origin in oral tradition and of its essential content, the interpretation of individual biblical passages."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 11,
+   "text": "In the chapters of this work, the sayings of each aggadic author are brought together in an arrangement that is not bound by any consideration found in the sources themselves. It was determined only by a few points of view that emerged from the thought contained in the sayings. The longer chapters naturally allowed the material to be divided more fully."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 11,
+   "text": "Everything that could not be placed under the subject headings is found under the headings \"Exegesis\" and \"Homiletics,\" arranged in the order of the biblical books."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 11,
+   "text": "It lies in the nature of the subject, however, that these last two headings, which are themselves not always strictly separated from each other, also include much that could have found a place under one or another of the subject headings. Likewise, almost all the sayings in the sections arranged by subject are also exegetical or homiletic in character."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 12,
+   "text": "The present volume treats those Amoraim of the Land of Israel who are usually called the first and second generations of the Amoraim."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 12,
+   "text": "Only Eleazar ben Pedat, who can still be counted in the second generation, and several aggadists of the early amoraic period of whom only a small number of sayings survive, have been left for the next volume."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 12,
+   "text": "In the appendix I give a supplement to the main chapter of the introduction to the Yerushalmi [<i>Mevo ha-Yerushalmi</i>] by my late teacher, Z. Frankel."
+  },
+  {
+   "type": "body",
+   "page": "XV",
+   "sec": 1,
+   "para": 12,
+   "text": "Besides the index [p. XVI] of the Amoraim and Tannaim, I have already added the subject index to this first volume, since the two others may be able to follow it only after a considerable time."
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 13,
+   "text": "* * *"
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 14,
+   "text": "In conclusion, may I be permitted to point out that I would be glad to see my account of the aggadah of the Amoraim of the Land of Israel regarded also as a contribution to the history of the land in which the men presented here lived and worked."
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 14,
+   "text": "They were the last heads and teachers of Judaism in its homeland, which after them ceased forever to serve Israel in the Diaspora as its spiritual center."
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 14,
+   "text": "Sparse as the information is about the outward fortunes of the Jews of the Land of Israel in the amoraic period, the sources for their inner life, their thought and feeling, flow all the more richly."
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 14,
+   "text": "Here the representatives and spiritual leaders of these Jews are characterized on the basis of a considerable part of their literary legacy. This gives new content to our picture of the inner conditions and the spiritual aspirations of a large, and indeed the native, part of the population of Palestine."
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 14,
+   "text": "My work can thus be regarded as a contribution to carrying out an idea that one of the most substantial and most stimulating works of our modern Jewish literature began to realize: Joseph Derenbourg's \"Essay on the History of Palestine according to the Talmuds and the Other Rabbinic Sources.\"{tn:c}"
+  },
+  {
+   "type": "body",
+   "page": "XVI",
+   "sec": 1,
+   "para": 14,
+   "text": "The revered author of that work is at work in the full vigor of an old age blessed by God. On his eightieth birthday, may my work on the Amoraim of the Land of Israel bring him my thanks for the instruction and the stimulation that I, like so many others, have drawn from the fruits of his scholarly activity. May it also bring him my thanks for the friendship with which he honors me, and which I hope I may long be permitted to enjoy!"
+  },
+  {
+   "type": "heading",
+   "page": "XVI",
+   "sec": 1,
+   "para": 15,
+   "text": "<b>W. Bacher</b>"
+  }
+ ],
+ "notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "The Tannaim are the sages of the first two centuries CE, whose teachings are collected above all in the Mishnah; the Amoraim are the sages of the Talmud who came after them. <i>Aggadah</i>, the subject of this work, is the nonlegal part of rabbinic teaching, as distinct from <i>halakhah</i>, the law."
+  },
+  {
+   "id": "b",
+   "text": "Epigones are the successors of a great age, who live on its legacy and have less creative power of their own."
+  },
+  {
+   "id": "c",
+   "text": "Bacher gives the title in German. The book is the <i>Essai sur l'histoire et la géographie de la Palestine</i>, part I (1867); the present volume is dedicated to Derenbourg on his eightieth birthday, August 21, 1891."
+  }
+ ],
+ "meta": {
+  "section": "1"
+ }
+}
