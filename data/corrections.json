@@ -306,6 +306,33 @@
  {"note": 3, "from": "אחד דורש)", "to": "אחד דורשן)", "why": "read on the scan"},
  {"note": 24, "from": "בכיריייא", "to": "בכירייא", "why": "read on the scan"}
 ],
+"11@84-92": [
+ {"note": 59, "from": "Jer. פסוק זה כולו על שם שכינה נ׳. B. פסוק זה ברוח הקדש נאמר.", "to": "Jer. פסוק זה ברוח הקדש נאמר. B. פסוק זה כולו על שם שכינה נ׳.", "why": "read on the scan"},
+ {"note": 63, "from": "את עבר", "to": "את עבד", "why": "read on the scan"},
+ {"note": 46, "from": "ebenfalls אָדם", "to": "ebenfalls אָדֹם", "why": "read on the scan"}
+],
+"11@93-101": [
+ {"note": 30, "from": "נשמן", "to": "נטמן", "why": "read on the scan"},
+ {"note": 33, "from": "עניתי לו", "to": "עוניתי לו", "why": "read on the scan"},
+ {"note": 42, "from": "פומא): פומא", "to": "פזמא): פזמא", "why": "read on the scan"},
+ {"note": 45, "from": "ומשירי", "to": "ומשירוֹ", "why": "read on the scan"},
+ {"para": 6, "from": "ממְקֻדָּשָׁיו[?]", "to": "ממְקֻדָשָיו", "why": "read on the scan"}
+],
+"11@102-110": [
+ {"para": 2, "from": "מטתוֹ (l.", "to": "מטתו (l.", "why": "read on the scan"},
+ {"note": 11, "from": "Pessikta[?]", "to": "Pesskta", "why": "read on the scan"},
+ {"note": 27, "from": "מאתינם", "to": "מאתינס", "why": "by the sense"}
+],
+"11@111-124": [
+ {"note": 7, "from": "למריידהו", "to": "למרייהו", "why": "read on the scan"},
+ {"para": 12, "from": "^{337_2}). —.", "to": "^{337_2}). —", "why": "read on the scan"},
+ {"note": 47, "from": "Zu אלונין", "to": "Zu אלוגין", "why": "read on the scan"}
+],
+"12@7-18": [
+ {"para": 7, "from": "התקוששו", "to": "התקששו", "why": "read on the scan"},
+ {"note": 34, "from": "התקוששו", "to": "התקששו", "why": "read on the scan"},
+ {"note": 49, "from": "מתיאש", "to": "מתייאש", "why": "read on the scan"}
+],
 "16": [
  {"note": 13, "from": "התניה", "to": "חתניה", "why": "read on the scan", "all": true},
  {"note": 18, "from": "Tanch. B. בראש' 7", "to": "Tanch. B. ברא' 7", "why": "read on the scan"},

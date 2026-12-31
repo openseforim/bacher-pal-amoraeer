@@ -29,6 +29,8 @@ OTHERS = re.compile(r"(?:\b(?:Levy|Kohut|Brüll|Weiss|Weiß|Halevy|Frankel|Grät
                     r"|Beiträge|Alterthumskunde|Aruch|Arukh|Wörterbuch|Zeitschrift|Psalmen|Bibliographie|Religionsgeschichte|Mischna|Abhandlungen|ha-Takkanot\]|Lehnwörter|Schriften|Geschichte|Hebraica|Yalkut"
                     r"|ve-Dorshav|on the passage|Ibid\.)[^.;]{0,12}, |Rabbinowicz(?: on [^(]{1,25})? \()$")
 OWN = re.compile(r"(?:Die Agada der Tannaiten|Tannaiten)[^.;]{0,12}, $")
+# a volume with no title in front is one of this work only after a plain "see", "cf." or "above" (owner, 31-Dec-2026: "Dikdukei Soferim, vol. I, p. 39" was a link)
+PLAIN = re.compile(r"(?:^|[\s(\[])(?:[Ss]ee(?: also)?|[Cc]f\.(?: also)?|[Cc]ompare|[Aa]bove,?|[Oo]n|[Ii]n) $")
 BABYLONIAN = re.compile(r"babylonischen Amoräer[^.;]{0,12}, $")
 
 
@@ -81,7 +83,7 @@ their versions. The German text stands beside an English translation. The work c
                 self.tannaiten = json.loads((self.root / "data/tannaiten-pages.json").read_text("utf-8"))
             place = self.tannaiten.get(str(vol), {}).get(m[2])
             return f'<a class="xref" href="{TANNAITEN}{place}">{m[0]}</a>' if place else m[0]
-        if OTHERS.search(before) or BABYLONIAN.search(before):
+        if OTHERS.search(before) or BABYLONIAN.search(before) or not PLAIN.search(before):
             return m[0]
         if not hasattr(self, "places"):                        # (volume, printed page) -> address of the row where the page begins
             self.places = {}
