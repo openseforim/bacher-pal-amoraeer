@@ -67,6 +67,12 @@ their versions. The German text stands beside an English translation. The work c
 </article>
 """
 
+    def data(self, name: str):
+        """The digital text explains every "Frankel" as his Darkhe ha-Mischna; a leaf (110 a) is one of his Mevo ha-Yerushalmi (Darkhe has page numbers)."""
+        t = (self.root / "data" / name).read_text("utf-8")
+        t = re.sub(r'<abbr t=\\"Z\. Frankel, Darkhe[^"]*\\">((?:(?!</abbr>).)*</abbr>,? \d+ ?[ab]\b)', r'<abbr t=\\"Z. Frankel, Mewo ha-Jeruschalmi (Introductio in Talmud Hierosolymitanum), Breslau 1870\\">\1', t)
+        return json.loads(t)
+
     def convert(self, t: str, lang: str, vol: int, before: str = "", second=None) -> str:
         t = self.here(t, lang, vol)
         t = re.sub(r" ?\[p\. ([IVX]+)\]", r' <span class="pg">p.&nbsp;\1</span>' if lang == "de" else "", t)          # the prefaces: no scan
