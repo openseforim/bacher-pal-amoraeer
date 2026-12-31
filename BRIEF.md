@@ -78,6 +78,7 @@ letter by letter: double yod (בריתו / ברייתו), the place of gershayim
 of the type silently (zn → zu, anf → auf): leave it so, and write a doubt without a fix. A misprint that the transcription has kept stays in the German; the English has the right form. Each `[?]` must be settled or kept with a doubt.
 
 **Bacher's own corrections** stand at the end of each volume (I, pp. 571–573; II, p. 545; III, pp. 801–802): `W\data\pieces\w\additions.md`. The German stays as printed, the English has the corrected form, with a translator's note only where the sense changes.
+**In notes too (owner, 31-Dec-2026):** a new statement or reference of these lists stands at the end of the note it belongs to as `[Bacher's addition: …]`; a correction that changes the sense is marked `[corrected by Bacher; print: …]`; a plain misprint has no mark.
 
 ## Rules for every agent
 

@@ -208,7 +208,7 @@
    "page": 178,
    "sec": 27,
    "para": 3,
-   "text": "When Ḥiyya died, Samuel bar Isaac took mourning upon himself, just as Ḥiyya had done when Assi died^{178_5})."
+   "text": "When Ḥiyya died, Samuel bar Isaac took mourning upon himself, just as Ḥiyya had done when Assi died^{178_5}).{tn:b}"
   },
   {
    "type": "body",
@@ -815,7 +815,7 @@
   {
    "marker": "^{177_5})",
    "page": 177,
-   "text": "<a r=\"Jerusalem Talmud Rosh Hashanah 2:5\">Yerushalmi Rosh Hashanah 58b</a>; <a r=\"Jerusalem Talmud Sanhedrin 1:2\">Yerushalmi Sanhedrin 18c</a>; <a r=\"Midrash Shmuel 10:1\">Midrash Shmuel, beginning of ch. 10</a>: Kahana finished the prayer much later than Ḥiyya, who was standing in front of him. Ḥiyya then says to him: \"So you are accustomed to do at home (in Babylonia); you torment your great men.\" Kahana excuses himself by saying that he comes from the house of Eli and wants to atone by prayer for the curse that weighs on it (1 Samuel 3:14). Compare also <a r=\"Jerusalem Talmud Berakhot 7:3\">Yerushalmi Berakhot 11c</a>: Ḥiyya bar Abba defends Zeira, who had followed the Babylonian custom in a liturgical detail, with the words: ארפוניה דכן אינון נהגין גבייהו [Leave him, for so they are accustomed to do at home].{tn:b}"
+   "text": "<a r=\"Jerusalem Talmud Rosh Hashanah 2:5\">Yerushalmi Rosh Hashanah 58b</a>; <a r=\"Jerusalem Talmud Sanhedrin 1:2\">Yerushalmi Sanhedrin 18c</a>; <a r=\"Midrash Shmuel 10:1\">Midrash Shmuel, beginning of ch. 10</a>: Kahana finished the prayer much later than Ḥiyya, who was standing in front of him. Ḥiyya then says to him: \"So you are accustomed to do at home (in Babylonia); you torment your great men.\" Kahana excuses himself by saying that he comes from the house of Eli and wants to atone by prayer for the curse that weighs on it (1 Samuel 3:14). Compare also <a r=\"Jerusalem Talmud Berakhot 7:3\">Yerushalmi Berakhot 11c</a>: Ḥiyya bar Abba defends Zeira, who had followed the Babylonian custom in a liturgical detail, with the words: ארפוניה דכן אינון נהגין גבייהו [Leave him, for so they are accustomed to do at home].{tn:c}"
   },
   {
    "marker": "^{178_1})",
@@ -885,7 +885,7 @@
   {
    "marker": "^{179_8})",
    "page": 179,
-   "text": "Bavli Kiddushin 30a. — A child of his died at a tender age, see Ketubot 8b. — A piece of advice that Ḥiyya bar Abba gave his sons, in case they should be called in to the deliberation on the intercalation, is reported in Sanhedrin 70b.{tn:c}"
+   "text": "Bavli Kiddushin 30a. — A child of his died at a tender age, see Ketubot 8b. — A piece of advice that Ḥiyya bar Abba gave his sons, in case they should be called in to the deliberation on the intercalation, is reported in Sanhedrin 70b.{tn:d}"
   },
   {
    "marker": "^{180_1})",
@@ -1020,7 +1020,7 @@
   {
    "marker": "^{185_2})",
    "page": 185,
-   "text": "<a r=\"Jerusalem Talmud Berakhot 4:2\">Yerushalmi Berakhot 7d</a>. ר׳ חייא בר אבא מוסיף [R. Ḥiyya bar Abba adds], namely to the prayer that, according to Eleazar, Neḥunya ben ha-Kanah said after the main prayer.{tn:d}"
+   "text": "<a r=\"Jerusalem Talmud Berakhot 4:2\">Yerushalmi Berakhot 7d</a>. ר׳ חייא בר אבא מוסיף [R. Ḥiyya bar Abba adds], namely to the prayer that, according to Eleazar, Neḥunya ben ha-Kanah said after the main prayer.{tn:e}"
   },
   {
    "marker": "^{185_3})",
@@ -1110,14 +1110,18 @@
   },
   {
    "id": "b",
-   "text": "In the text of Yerushalmi Berakhot 7:3 on Sefaria the one who defends Zeira with these words is not Ḥiyya bar Abba but R. Ḥiyya bar Ashi."
+   "text": "Bacher corrected this later (vol. III, p. 35, note 7): Samuel bar Isaac did not himself take on mourning, but received Ḥiyya's mourners and gave them meat and wine. Yerushalmi Berakhot 3:1 says the same of Ḥiyya at the death of Assi."
   },
   {
    "id": "c",
-   "text": "Bavli Sanhedrin 70b: \"Go up early and come out early, so that people will hear of you.\""
+   "text": "In the text of Yerushalmi Berakhot 7:3 on Sefaria the one who defends Zeira with these words is not Ḥiyya bar Abba but R. Ḥiyya bar Ashi."
   },
   {
    "id": "d",
+   "text": "Bavli Sanhedrin 70b: \"Go up early and come out early, so that people will hear of you.\""
+  },
+  {
+   "id": "e",
    "text": "In the text of Yerushalmi Berakhot 4:2 on Sefaria this is the prayer that Eleazar himself used to say after the main prayer. Neḥunya ben ha-Kanah is named only in the Mishnah before it, with another prayer."
   }
  ],

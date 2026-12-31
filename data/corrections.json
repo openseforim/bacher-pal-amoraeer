@@ -786,5 +786,59 @@
 ],
 "35": [
  {"para": 26, "from": "l. דייקנו", "to": "l. דיוקנו", "why": "read on the scan"}
+],
+"37@1-10": [
+ {"para": 2, "from": "hat ihr geboren", "to": "hat ihn geboren", "why": "read on the scan"},
+ {"note": 2, "from": "זְעֵירָה", "to": "זְעִירָה", "why": "read on the scan"},
+ {"note": 6, "from": "ורב הונא הוון", "to": "ורב חונא הוון", "why": "read on the scan"},
+ {"note": 6, "from": "אבא בר רב הונא", "to": "אבא בר רב חונא", "why": "read on the scan"},
+ {"note": 24, "from": "Palästtna[?]", "to": "Palästtna", "why": "read on the scan"},
+ {"note": 28, "from": "צֻמין[?]", "to": "צומין", "why": "read on the scan"},
+ {"note": 69, "from": "ונפול עליה", "to": "ונפול עלויה", "why": "read on the scan"}
+],
+"37@11-20": [
+ {"note": 12, "from": "Koheletvers", "to": "Kohelethvers", "why": "read on the scan"},
+ {"note": 21, "from": "ניחוך ולא נחיך", "to": "גיחוך ולא גחיך", "why": "read on the scan"},
+ {"note": 25, "from": "זעירא): j. Berach. 10 b", "to": "זעירא); j. Berach. 10 b", "why": "read on the scan"},
+ {"note": 25, "from": "גיזורא[?]", "to": "גיזורא", "why": "read on the scan"},
+ {"note": 26, "from": "לשון נותי הוא", "to": "לשון ניותי הוא", "why": "read on the scan"},
+ {"note": 30, "from": "צדוקא[?]", "to": "צדוקא", "why": "read on the scan"},
+ {"note": 46, "from": "חמי לין", "to": "חמי לון", "why": "read on the scan"},
+ {"note": 46, "from": "מודעזע", "to": "מזדעזע", "why": "read on the scan"},
+ {"note": 56, "from": "שבירו", "to": "שביררו", "why": "read on the scan"},
+ {"note": 58, "from": "אזוגי זוגי", "to": "אזוזי זוזי", "why": "read on the scan"},
+ {"note": 58, "from": "תחללוניה[?]", "to": "תחלונניה", "why": "read on the scan"},
+ {"note": 62, "from": ". . . ר\"ז סבר לקרובה", "to": "ר\"ז סבר לקרובה . . .", "why": "read on the scan"}
+],
+"37@21-34": [
+ {"note": 9, "from": "130[?]", "to": "130", "why": "read on the scan"},
+ {"note": 18, "from": "להוא[?]", "to": "להוא", "why": "read on the scan"},
+ {"note": 24, "from": "טובלא", "to": "מובלא", "why": "read on the scan"},
+ {"note": 25, "from": "מביא[?]", "to": "מביא", "why": "read on the scan"},
+ {"note": 62, "from": "אחרי[?]", "to": "אחר׳", "why": "read on the scan"},
+ {"note": 25, "from": "בייני", "to": "ביני", "why": "read on the scan"},
+ {"note": 28, "from": "Abulwalid", "to": "Abulwalîd", "why": "read on the scan"}
+],
+"38@1-12": [
+ {"para": 2, "from": "<i>Mescha</i>", "to": "<i>Meascha</i>", "why": "read on the scan"},
+ {"note": 17, "from": "„Riesser“", "to": "„Niesser“", "why": "read on the scan"},
+ {"note": 18, "from": "שיבשתא והוה מקלס", "to": "שיבשתא והיה מקלס", "why": "read on the scan"},
+ {"note": 35, "from": "סינא[?]", "to": "סיגא", "why": "read on the scan"},
+ {"note": 35, "from": "וכי חסי' צריכים", "to": "וכי חס' צריכים", "why": "read on the scan"},
+ {"note": 35, "from": "נודרין את הגדור", "to": "גודרין את הגדור", "why": "read on the scan"},
+ {"para": 9, "from": "so <i>zu</i> verstehen", "to": "so zu verstehen", "why": "read on the scan"},
+ {"note": 54, "from": "וזיגוד[?]", "to": "וזיגוד", "why": "read on the scan"},
+ {"para": 12, "from": "von <i>Moses</i> her", "to": "von Moses her", "why": "read on the scan"},
+ {"note": 72, "from": "dort zu מכתב gestellt", "to": "dort zu בכתב gestellt", "why": "read on the scan"},
+ {"note": 25, "from": "לקיים מכל מלמדי השכלתי", "to": "לקיים מכל הלמדי השכלתי", "why": "read on the scan"}
+],
+"38@13-22": [
+ {"para": 2, "from": "וּשְׁמַעְתִּיו[?]", "to": "ושְׁמַעְתִּיו", "why": "read on the scan"},
+ {"para": 2, "from": "וְשִׁמַּעְתִּיו[?]", "to": "וְשִׁמַּעְתִּיו", "why": "read on the scan"},
+ {"para": 3, "from": "הרעות'", "to": "הרעותי", "why": "read on the scan"},
+ {"note": 17, "from": "שהיק", "to": "שחיק", "why": "read on the scan"},
+ {"note": 32, "from": "לה׳[?]", "to": "לה׳", "why": "read on the scan"},
+ {"note": 34, "from": "חליש רישיה דנומיתה[?]", "to": "חלש רישיה דנומיתה", "why": "read on the scan"},
+ {"note": 24, "from": "ר' הוניא", "to": "ר' חוניא", "why": "read on the scan"}
 ]
 }
