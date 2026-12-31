@@ -96,8 +96,11 @@ their versions. The German text stands beside an English translation. The work c
             for p in self.pages:
                 n = 0
                 for s in p["slugs"]:
+                    para, words = None, 0                      # the rows as the kit makes them: a row ends with its paragraph, or when it has ROW words
                     for x in self.data(f"entries/{s}/de.json")["main"]:
-                        n += 1
+                        if x["para"] != para or words >= self.ROW:
+                            n, words = n + 1, 0
+                        para, words = x["para"], words + len(german.plain(x["text"]).split())
                         for q in [str(x["page"]), *re.findall(r"\[p\. (\d+)\]", x["text"])]:
                             self.places.setdefault((p["vol"], q), f"{p['file']}#u{n}")
         place = self.places.get((vol, m[2]))

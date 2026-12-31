@@ -840,5 +840,96 @@
  {"note": 32, "from": "לה׳[?]", "to": "לה׳", "why": "read on the scan"},
  {"note": 34, "from": "חליש רישיה דנומיתה[?]", "to": "חלש רישיה דנומיתה", "why": "read on the scan"},
  {"note": 24, "from": "ר' הוניא", "to": "ר' חוניא", "why": "read on the scan"}
+],
+"39": [
+ {"note": 34, "from": "אי יהודאי אי ארמאי ארמאי", "to": "אי יהודאי יהודאי אי ארמאי ארמאי", "why": "read on the scan"},
+ {"note": 45, "from": "היה דוד", "to": "חיה דוד", "why": "read on the scan"},
+ {"note": 45, "from": "הייתני", "to": "חייתני", "why": "read on the scan"},
+ {"para": 9, "from": "μυτήριον[?]", "to": "μυτήριον", "why": "read on the scan"}
+],
+"40": [
+ {"para": 3, "from": "^{65_4}))", "to": "^{65_4})", "why": "read on the scan"},
+ {"para": 3, "from": "^{65_5}))", "to": "^{65_5})", "why": "read on the scan"},
+ {"para": 7, "from": "(שגמתי)", "to": "(שיגמתי)", "why": "read on the scan"},
+ {"note": 40, "from": "eine[?] Töchter", "to": "eine Töchter", "why": "read on the scan"},
+ {"para": 8, "from": "(גלמוד^{74_1}))", "to": "(גלמוד)^{74_1})", "why": "read on the scan"},
+ {"note": 73, "from": "nach Gen. r. איבו", "to": "nach Gen. r. אייבו", "why": "read on the scan"},
+ {"note": 76, "from": "גזירתא[?]", "to": "גזירתא", "why": "read on the scan"},
+ {"note": 78, "from": "אח־העברות", "to": "אחר העברות", "why": "read on the scan"},
+ {"note": 84, "from": "למיגזא[?]", "to": "למיגזא", "why": "read on the scan"},
+ {"note": 84, "from": "ולמגזא[?]", "to": "ולמגזא", "why": "read on the scan"},
+ {"note": 84, "from": "רעתו[?]", "to": "רעתו", "why": "read on the scan"},
+ {"note": 76, "from": "דבנייה רבין היא", "to": "דבנייה רביין היא", "why": "read on the scan"},
+ {"note": 80, "from": "anonym ausgeführt", "to": "anonym angeführt", "why": "read on the scan"},
+ {"note": 50, "from": "(בדולקי, ניקורים)", "to": "(ניקורים, בדולקי)", "why": "read on the scan"}
+],
+"41": [
+ {"para": 2, "from": "<i>Chanin’s</i>", "to": "<i>Chanina’s</i>", "why": "read on the scan"},
+ {"para": 7, "from": "<i>Proemium</i>", "to": "<i>Prooemium</i>", "why": "read on the scan"},
+ {"note": 7, "from": "ר׳ הוניא", "to": "ר׳ חוניא", "why": "read on the scan"},
+ {"note": 12, "from": "אפירוטים[?]", "to": "אפיריטיס", "why": "read on the scan"},
+ {"note": 14, "from": "ר׳ הוניא", "to": "ר׳ חוניא", "why": "read on the scan"},
+ {"note": 21, "from": "statt ר׳ אבין", "to": "statt ר׳ אבון", "why": "read on the scan"},
+ {"note": 25, "from": "עומד על דעתי", "to": "עומד על דעתו", "why": "read on the scan"},
+ {"note": 36, "from": "נמורקין", "to": "גמורקין", "why": "read on the scan"}
+],
+"42": [
+ {"para": 10, "from": "כאשר התעו אתי", "to": "כאשר התעו אותי", "why": "read on the scan"},
+ {"note": 23, "from": "von ר׳ חנ׳", "to": "von ר׳ חני", "why": "read on the scan"},
+ {"note": 39, "from": "von באחד", "to": "von כאחד", "why": "read on the scan"},
+ {"note": 42, "from": "zu אתי בחר", "to": "zu אותי בחר", "why": "read on the scan"},
+ {"note": 53, "from": "geworden חני[?]", "to": "geworden חגי", "why": "read on the scan"}
+],
+"43": [
+ {"para": 4, "from": "<i>Nedifa</i>", "to": "<i>Redifa</i>", "why": "read on the scan"},
+ {"note": 22, "from": "b. Nedifa", "to": "b. Redifa", "why": "read on the scan"},
+ {"note": 4, "from": "<i>Scheschet</i>", "to": "<i>Schescheth</i>", "why": "read on the scan"},
+ {"note": 31, "from": "<i>Namens</i>", "to": "Namens", "why": "read on the scan"},
+ {"note": 33, "from": "לנרמיה[?]", "to": "לגרמיה", "why": "read on the scan"},
+ {"note": 47, "from": "כעו׳", "to": "כע׳", "why": "read on the scan"},
+ {"para": 8, "from": "כָּאן", "to": "כַּאן", "why": "read on the scan"},
+ {"note": 69, "from": "לימא איניש", "to": "לימא אינש", "why": "read on the scan"},
+ {"note": 70, "from": "סניא נהורא", "to": "סגיא נהורא", "why": "read on the scan"},
+ {"note": 70, "from": "סני נהור", "to": "סגי נהור", "why": "read on the scan"}
+],
+"44@1-13": [
+ {"para": 2, "from": "<i>Gibbel</i>", "to": "<i>Giddel</i>", "why": "read on the scan"},
+ {"note": 37, "from": "Baraitha u[?] Joma", "to": "Baraitha in Joma", "why": "read on the scan"},
+ {"note": 37, "from": "Ab. di[?] R. N.", "to": "Ab. di R. N.", "why": "read on the scan"},
+ {"para": 13, "from": "<i>in</i> bestimmtem", "to": "in bestimmtem", "why": "read on the scan"},
+ {"para": 13, "from": "<i>Gewicht</i>", "to": "Gewicht", "why": "read on the scan"}
+],
+"44@14-29": [
+ {"note": 3, "from": "לְרַחֲמְכֶם", "to": "לְרָחֵמְכֶם", "why": "read on the scan"},
+ {"note": 5, "from": "תְּאֻכְּלוּ [?]", "to": "תֹּאכְלוּ", "why": "read on the scan"},
+ {"note": 16, "from": "א״ר יעקב אמ״ר אבהו", "to": "אמ״ר יעקב אמ״ר אבהו", "why": "read on the scan"},
+ {"note": 28, "from": "Deutung von לראות, ib. (=", "to": "Deutung von לִרְאוֹת, ib. (=", "why": "read on the scan"},
+ {"note": 28, "from": "לַרְאוֹת [?]", "to": "לַרְאוֹת", "why": "read on the scan"},
+ {"note": 35, "from": "(der רבנן:", "to": "(der רבנן):", "why": "read on the scan"},
+ {"note": 40, "from": "מעבירים [?]", "to": "מעבירם", "why": "read on the scan"},
+ {"note": 42, "from": "מולך ומזלך מולו", "to": "מזלך ומזלך מזלו", "why": "read on the scan"},
+ {"para": 16, "from": "גָּרַם[?]", "to": "גָּרַם", "why": "read on the scan"}
+],
+"44@30-36": [
+ {"para": 1, "from": "עַנּוֹת[?]", "to": "עַנּוֹת", "why": "read on the scan"},
+ {"note": 8, "from": "אבותיו[?]", "to": "אבותי", "why": "read on the scan"},
+ {"para": 2, "from": "וָאָרֶב[?]", "to": "וָאָרֶב", "why": "read on the scan"},
+ {"note": 21, "from": "בהדא", "to": "כהדא", "why": "read on the scan"},
+ {"note": 26, "from": "איני שוכח", "to": "אינו שוכח", "why": "read on the scan"},
+ {"para": 6, "from": "אחפשׂ (mit שׂ, nicht שׁ)", "to": "אחפשׁ (mit שׁ, nicht שׂ)", "why": "read on the scan"},
+ {"note": 45, "from": "לצדקני", "to": "לצדקנו", "why": "read on the scan"},
+ {"note": 24, "from": "statt מה״ש: לבין", "to": "statt לבין מה״ש: לבין", "why": "read on the scan"},
+ {"note": 24, "from": "statt אחא)", "to": "statt ר׳ אחא)", "why": "read on the scan"}
+],
+"44@37-48": [
+ {"para": 1, "from": "L. גִּבֹּרִים.", "to": "L. גְּבָרִים.", "why": "read on the scan"},
+ {"para": 1, "from": "πλατεια", "to": "πλατεῖα", "why": "read on the scan"},
+ {"para": 2, "from": "wie אֵיבָה", "to": "wie אַיְבָה", "why": "read on the scan"},
+ {"note": 14, "from": "Schir r. zu 1, 2:", "to": "Schir r. zu 1, 2;", "why": "read on the scan"},
+ {"note": 41, "from": "להד׳", "to": "לה״ד", "why": "read on the scan"},
+ {"note": 53, "from": "g. E.;[?]", "to": "g. E.,", "why": "read on the scan"},
+ {"note": 55, "from": "נתבסם הע׳", "to": "נתבסס הע׳", "why": "read on the scan"},
+ {"note": 55, "from": "ומי ביסם את", "to": "ומי ביסס את", "why": "read on the scan"},
+ {"note": 28, "from": "Abaji</i>: nach", "to": "Abaji</i>; nach", "why": "read on the scan"}
 ]
 }
