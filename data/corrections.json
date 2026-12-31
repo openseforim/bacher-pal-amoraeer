@@ -558,5 +558,30 @@
  {"note": 15, "from": "שיש להן זרבוביות", "to": "שיש לה זרבוביות", "why": "read on the scan"},
  {"note": 32, "from": "ar. אזר", "to": "ar. אזד", "why": "read on the scan"},
  {"para": 8, "from": "קרצי", "to": "קרצו", "why": "read on the scan"}
+],
+"27@1-16": [
+ {"para": 8, "from": "בְּסוּפָהּ", "to": "בְּסוֹפָהּ", "why": "read on the scan"}
+],
+"27@17-28": [
+ {"para": 12, "from": "פִּצָּה[?]", "to": "פִּרְצָה", "why": "read on the scan"},
+ {"para": 8, "from": "ונִגַּשׁ", "to": "ונגש", "why": "read on the scan"},
+ {"note": 35, "from": "ויצפה·", "to": "ויצפה", "why": "read on the scan"}
+],
+"28@1-9": [
+ {"note": 5, "from": "ר\"י בן נפחא: ר\"י בן פנחס", "to": "ר\"י בן פנחס: ר\"י בן נפחא", "why": "read on the scan"},
+ {"note": 38, "from": "טבראי[?]", "to": "טבראי", "why": "read on the scan"},
+ {"note": 38, "from": "לוליבא aus לולייני corrumpirt", "to": "לוליבא aus לוליינאי corrumpirt", "why": "read on the scan"},
+ {"note": 46, "from": "לשמוע[?]", "to": "לשמוע", "why": "read on the scan"},
+ {"note": 55, "from": "ציר=צור", "to": "צור=צייר", "why": "read on the scan"},
+ {"note": 63, "from": "מַתְמִים[?]", "to": "מַתְמִים", "why": "read on the scan"},
+ {"note": 63, "from": "מְתַמֵּם[?]", "to": "מְתַמֵּם", "why": "read on the scan"},
+ {"note": 63, "from": "מִתַּמֵּם[?]", "to": "מִתַּמֵּם", "why": "read on the scan"}
+],
+"28@10-18": [
+ {"note": 19, "from": "לבית הכנסת מבית מדרש", "to": "לבית הכנסת זה מבית מדרש", "why": "read on the scan"},
+ {"note": 35, "from": "לְיַדִּיד[?]", "to": "לְיַדִּיד", "why": "read on the scan"},
+ {"note": 35, "from": "שנה: und deutet", "to": "שנה und deutet", "why": "read on the scan"},
+ {"note": 42, "from": "חנינא[?]", "to": "חנינא", "why": "read on the scan"},
+ {"note": 20, "from": "ולא מצאתי אל תאמין מצאת ולא יגעתי אל תאמין", "to": "ולא מצאת אל תאמין מצאתי ולא אל תאמין", "why": "read on the scan"}
 ]
 }
