@@ -507,5 +507,38 @@
  {"note": 22, "from": "שנאמר בי ואני", "to": "שנאמר בו ואני", "why": "read on the scan"},
  {"para": 12, "from": "der Feind, צַר", "to": "der Feind, צָר", "why": "read on the scan"},
  {"note": 37, "from": "לכל ענין. (", "to": "לכל ענין.. (", "why": "read on the scan"}
+],
+"25@1-6": [
+ {"note": 18, "from": "מר I", "to": "מד I", "why": "read on the scan"},
+ {"note": 32, "from": "ראש גדר", "to": "ראיש גדר", "why": "read on the scan"},
+ {"note": 39, "from": "נתועץ", "to": "נתיעץ", "why": "read on the scan"},
+ {"note": 60, "from": "des ῆ [?] an", "to": "des ἠ an", "why": "read on the scan"}
+],
+"25@7-19": [
+ {"para": 2, "from": "halachischexegetische", "to": "halachisch-exegetische", "why": "read on the scan"},
+ {"note": 72, "from": "לפני הקב\"ה ללמד ריקנין", "to": "לפני הקב\"ה ריקנין", "why": "read on the scan"},
+ {"note": 72, "from": "soviel wie זכות על האבות", "to": "soviel wie ללמד זכות על האבות", "why": "read on the scan"},
+ {"note": 38, "from": "ר' אחוה oder ר' אחווא", "to": "ר' אחווא oder ר' אחוה", "why": "read on the scan"},
+ {"note": 72, "from": "zu den הדורות הללו", "to": "zu den דורות הללו", "why": "read on the scan"}
+],
+"25@20-30": [
+ {"para": 7, "from": "לשׂשׂוֹן", "to": "לששון", "why": "read on the scan"},
+ {"para": 7, "from": "בשׂשׂוֹן", "to": "בששון", "why": "read on the scan"}
+],
+"25@31-38": [
+ {"para": 2, "from": "(הולדה)", "to": "(חולדה)", "why": "read on the scan"},
+ {"note": 8, "from": "בקעת בית חורן", "to": "בקעת בית חוורן", "why": "read on the scan"},
+ {"note": 24, "from": "(nur ist פילונ zu", "to": "(nur ist פילונו zu", "why": "read on the scan"},
+ {"note": 45, "from": "תהו ובהו=תוהה ובוהה", "to": "תוהה ובוהה=תהו ובהו", "why": "read on the scan"},
+ {"note": 40, "from": "götlich", "to": "göttlich", "why": "read on the scan"},
+ {"para": 8, "from": "zu vergessen“; und", "to": "zu vergessen“, und", "why": "read on the scan"},
+ {"para": 8, "from": "<i>ein</i> Tod", "to": "ein Tod", "why": "read on the scan"},
+ {"para": 5, "from": "der <i>ihm</i> nachsetzende", "to": "der ihm nachsetzende", "why": "read on the scan"}
+],
+"25@39-50": [
+ {"note": 24, "from": "(=ין)", "to": "(=יין)", "why": "read on the scan"},
+ {"para": 1, "from": "עֻלָהּ[?] = עֹלָה", "to": "עולה = עוֹלָה", "why": "read on the scan"},
+ {"note": 39, "from": "דברי[?]", "to": "דברי", "why": "read on the scan"},
+ {"para": 2, "from": "שכו (nicht", "to": "שׂכו (nicht", "why": "read on the scan"}
 ]
 }

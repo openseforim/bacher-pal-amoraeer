@@ -12,7 +12,7 @@ SAME = [(r"\bGamliel\b", "Gamaliel"), (r"\bShevi['’]it\b", "Sheviit"), (r"\bMe
         (r"\b(ff?)\.((?:</a>|\^\{\w+\}\))*)\.(?![.\s]*\.)", r"\1.\2"),      # "2:16 f.." at the end of a sentence
         (r"\b(?:[Tt]hirteen|13) rules\b", "Thirteen Rules"), (r"\bin human language\b", "in the language of human beings"),
         (r"(?<=[a-z,;\]>] )(?<!blessed be )Himself\b(?!-| who| by who| to who| and to you| belongs)", "himself"),
-        (r"(?<=[a-z,;\]>] )(?<!blessed be )He\b(?!-| who| by who| to who| and to you| belongs)", "he"),
+        (r"(?<=[a-z,;\]>] )(?<!blessed be )(?<!\.</a> )(?<!\.</i> )(?<!\.\] )He\b(?!-| who| by who| to who| and to you| belongs)", "he"),
         (r"(?<=[a-z,;\]>] )(?<!blessed be )His\b(?!-| who| by who| to who| and to you| belongs)", "his"),
         (r"(?<=[a-z,;\]>] )(?<!blessed be )Him\b(?!-| who| by who| to who| and to you| belongs)", "him"),      # God: small, but "to Him who spoke"
         (r"\bModiite\b", "Modi'ite"),
