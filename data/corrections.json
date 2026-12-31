@@ -178,6 +178,15 @@
  {"note": 41, "from": "ניגדי[?]", "to": "ניגהי", "why": "read on the scan"},
  {"note": 52, "from": "שמנעת", "to": "שמגעת", "why": "read on the scan"}
 ],
+"11@1-12": [
+ {"para": 12, "from": "^{218_1}))", "to": "^{218_1})", "why": "read on the scan"},
+ {"para": 12, "from": "^{218_2}))", "to": "^{218_2})", "why": "read on the scan"},
+ {"para": 12, "from": "^{218_3}))", "to": "^{218_3})", "why": "read on the scan"},
+ {"para": 12, "from": "^{218_4}))", "to": "^{218_4})", "why": "read on the scan"},
+ {"para": 12, "from": "phantasiische", "to": "phantastische", "why": "read on the scan"},
+ {"note": 48, "from": "חויתו", "to": "חזיתו", "why": "read on the scan"},
+ {"note": 12, "from": "fünfzig Aussprüche <i>", "to": "fünfzig Aussprüche. <i>", "why": "read on the scan"}
+],
 "16": [
  {"note": 13, "from": "התניה", "to": "חתניה", "why": "read on the scan", "all": true},
  {"note": 18, "from": "Tanch. B. בראש' 7", "to": "Tanch. B. ברא' 7", "why": "read on the scan"},
