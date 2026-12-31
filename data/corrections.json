@@ -1,0 +1,58 @@
+{
+"2@1-13": [
+ {"note": 3, "from": "ר׳ חנינא בר חמא יספל עמכם", "to": "יטפל עמכם ר׳ חנינא בר חמא", "why": "read on the scan"},
+ {"note": 22, "from": "בשלה מגלת", "to": "בטלה מגלת", "why": "read on the scan"},
+ {"note": 41, "from": "ararmäisch[?]", "to": "ararmäisch", "why": "read on the scan"},
+ {"note": 67, "from": "ענוותנותה", "to": "עינוותנותה", "why": "read on the scan"}
+],
+"2@14-23": [
+ {"note": 4, "from": "שנת תורתך", "to": "שנת תתורתך", "why": "read on the scan"},
+ {"note": 14, "from": "8 c unten: Vgl.", "to": "8 c unten. Vgl.", "why": "read on the scan"}
+],
+"2@24-32": [
+ {"para": 2, "from": "שׂליו", "to": "שליו", "why": "read on the scan"},
+ {"para": 2, "from": "שׁלוה", "to": "שלוה", "why": "read on the scan"},
+ {"para": 2, "from": "סלויִן", "to": "סלוין", "why": "read on the scan"},
+ {"note": 23, "from": "תלמיד ותיק", "to": "תלמיד וותיק", "why": "read on the scan"}
+],
+"3": [
+ {"note": 20, "from": "שבא זה ובררו בידי", "to": "שבא זה וביררו בידי", "why": "read on the scan"},
+ {"note": 23, "from": "ושם = ושם", "to": "ושׂם = ושׁם", "why": "read on the scan"},
+ {"note": 51, "from": "בשם בית ר' ינאי", "to": "בשם בית ר' יניי", "why": "read on the scan"}
+],
+"4": [
+ {"note": 4, "from": "בריה דר' חייא[?]", "to": "בריה דר' חייא", "why": "read on the scan"},
+ {"note": 5, "from": "חזקיהו תורגמנא", "to": "חזקיהו תורגמינא", "why": "read on the scan"}
+],
+"5@1-13": [
+ {"note": 50, "from": "בְּבַהָמִין[?]", "to": "בְּבַהָמִין", "why": "read on the scan"}
+],
+"5@14-29": [
+ {"note": 20, "from": "ארנדקי שלהן", "to": "אדנדקי שלהן", "why": "read on the scan"},
+ {"note": 21, "from": "ודאי דווקא", "to": "והאי דווקא", "why": "read on the scan"},
+ {"para": 2, "from": "l. העולים", "to": "l. העוּלים", "why": "read on the scan"},
+ {"note": 84, "from": "זה[?] אחד", "to": "זה אחד", "why": "read on the scan"},
+ {"note": 46, "from": "Form בַּכֹּחַ", "to": "Form בַכֹּחַ", "why": "read on the scan"},
+ {"note": 46, "from": "st. בְּכֹחַ", "to": "st. בְכֹחַ", "why": "read on the scan"},
+ {"note": 35, "from": "Zu Gen. r. c. 95", "to": "In Gen. r. c. 95", "why": "read on the scan"},
+ {"note": 78, "from": "אנאלינין", "to": "אגאלינין", "why": "read on the scan"}
+],
+"6@1-10": [
+ {"note": 9, "from": "פרוד, wo", "to": "פרווד, wo", "why": "read on the scan"},
+ {"note": 15, "from": "רומם הייתי", "to": "רומס הייתי", "why": "by the sense"},
+ {"note": 19, "from": "פנחם statt", "to": "פנחס statt", "why": "by the sense"}
+],
+"6@11-21": [
+ {"note": 13, "from": "שציותה", "to": "שצויתה", "why": "read on the scan"},
+ {"note": 18, "from": "ואבריחהו מעלי כד״א", "to": "כד״א ואבריחהו מעלי", "why": "read on the scan"},
+ {"note": 18, "from": "רִחֲקו[?]", "to": "רִחֲקו", "why": "read on the scan"},
+ {"note": 21, "from": "בספר תלים הראשון", "to": "בספר תלים בספר הראשון", "why": "read on the scan"},
+ {"note": 33, "from": "זקופה[?]", "to": "זקוף", "why": "read on the scan"},
+ {"note": 55, "from": "כך היה דריש", "to": "כד היה דריש", "why": "read on the scan"},
+ {"note": 55, "from": "πρότερον[?]", "to": "πρότερον", "why": "read on the scan"},
+ {"para": 10, "from": "Gewässern^{108_1}).)", "to": "Gewässern^{108_1}).", "why": "read on the scan"}
+],
+"7": [
+ {"note": 8, "from": "כמה הוא", "to": "כמא הוא", "why": "read on the scan"}
+]
+}

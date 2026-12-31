@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Wilhelm Bacher, Die Agada der palästinensischen Amoräer: reading edition with English translation"
+type: dataset
+authors:
+  - family-names: Brand
+    given-names: Ezra
+abstract: "The aggadah of the Amoraim of the Land of Israel, sage by sage, from the disciples of Judah the Prince to Tanḥuma (Strassburg, 1892–1899): the German text with its notes and an English translation. German text from Igor Mendel Itkin (ed.), Wilhelm Bacher – digital transcriptions (version 1.0.1, 2026, CC BY 4.0), compared with the scan and corrected; English translation with AI models."
+license: CC-BY-SA-4.0
+url: "https://openseforim.org/bacher-pal-amoraeer/"
+repository-code: "https://github.com/openseforim/bacher-pal-amoraeer"
+languages:
+  - eng
+  - deu
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"
+  - "Wilhelm Bacher"
+  - "Die Agada der palästinensischen Amoräer"
+  - "aggadah"
+  - "Amoraim"
+  - "Talmud"
+  - "midrash"
+  - "rabbinic literature"
+  - "German"
