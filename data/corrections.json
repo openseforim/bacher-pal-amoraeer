@@ -334,10 +334,64 @@
  {"para": 12, "from": "^{337_2}). —.", "to": "^{337_2}). —", "why": "read on the scan"},
  {"note": 47, "from": "Zu אלונין", "to": "Zu אלוגין", "why": "read on the scan"}
 ],
+"12@1-6": [
+ {"note": 7, "from": "מילךְ", "to": "מילף", "why": "read on the scan"},
+ {"note": 36, "from": "(קונם, קונח)", "to": "(קונס, קונח)", "why": "read on the scan"},
+ {"note": 38, "from": "ספר; חזן", "to": "ספר, חזן", "why": "read on the scan"}
+],
 "12@7-18": [
  {"para": 7, "from": "התקוששו", "to": "התקששו", "why": "read on the scan"},
  {"note": 34, "from": "התקוששו", "to": "התקששו", "why": "read on the scan"},
  {"note": 49, "from": "מתיאש", "to": "מתייאש", "why": "read on the scan"}
+],
+"12@19-34": [
+ {"note": 48, "from": "ברי נחמיה", "to": "בר׳ נחמיה", "why": "read on the scan"},
+ {"note": 52, "from": "(רקתך)", "to": "(רֵקתך)", "why": "read on the scan"}
+],
+"12@35-46": [
+ {"note": 14, "from": "אביינים", "to": "אבייניס", "why": "read on the scan"},
+ {"note": 51, "from": "שנעשה לויה", "to": "שנעשה לוייה", "why": "read on the scan"}
+],
+"12@47-56": [
+ {"note": 11, "from": "חיישה של אש", "to": "חייטה של אש", "why": "read on the scan"},
+ {"note": 12, "from": "in[?]", "to": "in", "why": "read on the scan"},
+ {"note": 18, "from": "ריש בתורה", "to": "רש בתורה", "why": "read on the scan"},
+ {"note": 29, "from": "(שור)", "to": "(שוּר)", "why": "read on the scan"},
+ {"note": 32, "from": "נֹדִי", "to": "נוֹדִי", "why": "read on the scan"},
+ {"note": 39, "from": "אף והימה", "to": "אף וחימה", "why": "read on the scan"},
+ {"note": 42, "from": "ראשי נייסות", "to": "ראשי גייסות", "why": "read on the scan"},
+ {"para": 9, "from": "תֵאָכְלו", "to": "תְאֻכְלוּ", "why": "read on the scan"},
+ {"note": 62, "from": "(V. 2)", "to": "(B. 2)", "why": "read on the scan"},
+ {"note": 63, "from": "(V. 17)", "to": "(B. 17)", "why": "read on the scan"},
+ {"para": 10, "from": "שְׁמִי כה", "to": "שְׁמִי כֹה", "why": "read on the scan"},
+ {"para": 10, "from": "ויעתר[?]", "to": "ויעתר", "why": "by the sense"}
+],
+"12@57-64": [
+ {"note": 2, "from": "(V. 3)", "to": "(B. 3)", "why": "read on the scan"},
+ {"note": 23, "from": "(V. 28)", "to": "(B. 28)", "why": "read on the scan"},
+ {"note": 23, "from": "(V. 10 Ende)", "to": "(B. 10 Ende)", "why": "read on the scan"},
+ {"note": 38, "from": "(V. 2)", "to": "(B. 2)", "why": "read on the scan"},
+ {"note": 35, "from": "אדם ריש מלמטה", "to": "אדם רש מלמטה", "why": "read on the scan"},
+ {"note": 37, "from": "Chija b. Abba", "to": "Chija b. Adda", "why": "read on the scan"},
+ {"note": 7, "from": "עילה = עולה", "to": "עולה = עוֹלה", "why": "read on the scan"}
+],
+"12@65-74": [
+ {"note": 6, "from": "משה[?]", "to": "משה", "why": "read on the scan"},
+ {"note": 6, "from": "(V. 2)", "to": "(B. 2)", "why": "read on the scan"},
+ {"note": 12, "from": "פזי), s. oben", "to": "פזי, s. oben", "why": "read on the scan"},
+ {"note": 24, "from": "es אלו und", "to": "es אֵלוֹ und", "why": "read on the scan"},
+ {"note": 46, "from": "היה ליה", "to": "הוה ליה", "why": "read on the scan"},
+ {"note": 46, "from": "(עדניך: כל", "to": "(עדניך): כל", "why": "read on the scan"}
+],
+"14@1-13": [
+ {"note": 2, "from": "zum Hause 'R. Chama", "to": "zum Hause R. Chama", "why": "read on the scan"},
+ {"note": 19, "from": "Sentenz[?]", "to": "Sentenz", "why": "read on the scan"},
+ {"note": 26, "from": "ומדלנות", "to": "ומדלגות", "why": "read on the scan", "all": true},
+ {"note": 33, "from": "mit ש' gelesen", "to": "mit שׁ gelesen", "why": "read on the scan"},
+ {"para": 9, "from": "den Zaun, welchen", "to": "den Zaum, welchen", "why": "read on the scan"},
+ {"note": 47, "from": "כך נסתכלתי", "to": "בך נסתכלתי", "why": "read on the scan"},
+ {"note": 66, "from": "ואינה יודעת מה", "to": "ואינה יודעה מה", "why": "read on the scan"},
+ {"note": 11, "from": "למרקולים", "to": "למרקוליס", "why": "read on the scan"}
 ],
 "16": [
  {"note": 13, "from": "התניה", "to": "חתניה", "why": "read on the scan", "all": true},
