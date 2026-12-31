@@ -458,5 +458,54 @@
 "17": [
  {"para": 4, "from": "ר' אבמכים", "to": "ר' אבמכיס", "why": "read on the scan"},
  {"para": 7, "from": "תימא בר פפיים", "to": "תימא בר פפייס", "why": "read on the scan"}
+],
+"24@1-10": [
+ {"note": 55, "from": "לך חללים gedeutet", "to": "לך חללים חללים gedeutet", "why": "read on the scan"},
+ {"note": 55, "from": "noch berichtet; dass", "to": "noch berichtet, dass", "why": "read on the scan"}
+],
+"24@11-19": [
+ {"note": 11, "from": "עַתָר[?]", "to": "עָתָר", "why": "read on the scan"},
+ {"note": 22, "from": "מַעֲשֶׂה in dem", "to": "מַעֲשֵׂה in dem", "why": "read on the scan"},
+ {"note": 37, "from": "אין עפרו נגער", "to": "אין עפרו ננער", "why": "read on the scan"},
+ {"note": 53, "from": "Sündflut ausgeführt", "to": "Sündflut angeführt", "why": "read on the scan"},
+ {"note": 55, "from": "עֲבַר את הדין", "to": "עִבֵּר את הדין", "why": "read on the scan"}
+],
+"24@20-28": [
+ {"note": 7, "from": "הוא[?]", "to": "הוא", "why": "read on the scan"},
+ {"note": 51, "from": "selbst?[?] (לא", "to": "selbst (לא", "why": "read on the scan"}
+],
+"24@29-38": [
+ {"note": 6, "from": "להכנים", "to": "להכניס", "why": "by the sense", "all": true},
+ {"note": 7, "from": "דהתחתנו[?]", "to": "התחתנו", "why": "read on the scan"},
+ {"note": 8, "from": "ר׳ יסא[?]", "to": "ר׳ נסא", "why": "read on the scan"},
+ {"note": 19, "from": "ר׳ ניסי[?]", "to": "ר׳ ניסי", "why": "read on the scan"},
+ {"para": 10, "from": "ושִפח", "to": "ושפח", "why": "read on the scan"}
+],
+"24@39-46": [
+ {"note": 3, "from": "חמתהפכות[?]", "to": "המתהפכות", "why": "by the sense"},
+ {"note": 8, "from": "יוביני וארקוריאני", "to": "יובייני וארקוריאני", "why": "read on the scan"},
+ {"note": 8, "from": "113[?]", "to": "113", "why": "read on the scan"},
+ {"note": 23, "from": "יְלַמְּדוּן[?]", "to": "יְלַמְּדוּן", "why": "read on the scan"},
+ {"para": 2, "from": "אֹנֵן[?]", "to": "אנן", "why": "read on the scan"},
+ {"note": 34, "from": "(ב=ו)", "to": "(ב=וו)", "why": "read on the scan"},
+ {"note": 34, "from": "מְטַוְרָד[?]", "to": "מִטְוָורָד", "why": "read on the scan"},
+ {"note": 39, "from": "c. 40: שאדם", "to": "c. 40: עד שאדם", "why": "read on the scan"},
+ {"para": 7, "from": "(הורד, lies", "to": "(הוּרד, lies", "why": "read on the scan"}
+],
+"24@47-51": [
+ {"note": 11, "from": "das biblische שֹׁטֵר selbst", "to": "das biblische שׁוֹטֵר selbst", "why": "read on the scan"},
+ {"note": 11, "from": "dann genauer שְׁטָרוֹ zu punktiren", "to": "dann genauer שָׁטְרוֹ zu punktiren", "why": "read on the scan"},
+ {"note": 32, "from": "וולנס [?]", "to": "וולנס", "why": "read on the scan"},
+ {"note": 32, "from": "פלנים", "to": "פלניס", "why": "read on the scan"}
+],
+"24@52-61": [
+ {"note": 13, "from": "בכהוגה [?]", "to": "בכהוגה", "why": "read on the scan"},
+ {"para": 5, "from": "וְהֵזוֹנוֹת[?]", "to": "וַחֲזוֹנוֹת", "why": "read on the scan"},
+ {"note": 42, "from": "גליא: גדיא, עין קוץ: עין כוס", "to": "עין כוס: עין קוץ, גדיא: גליא", "why": "read on the scan"}
+],
+"24@62-74": [
+ {"note": 22, "from": "שנאמר בי ואני", "to": "שנאמר בו ואני", "why": "read on the scan"},
+ {"para": 12, "from": "der Feind, צַר", "to": "der Feind, צָר", "why": "read on the scan"},
+ {"note": 37, "from": "לכל ענין. (", "to": "לכל ענין.. (", "why": "read on the scan"}
 ]
 }
