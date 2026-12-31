@@ -306,6 +306,12 @@
  {"note": 3, "from": "אחד דורש)", "to": "אחד דורשן)", "why": "read on the scan"},
  {"note": 24, "from": "בכיריייא", "to": "בכירייא", "why": "read on the scan"}
 ],
+"11@73-83": [
+ {"note": 22, "from": "νύμφη[?]", "to": "νύμφη", "why": "read on the scan"},
+ {"note": 22, "from": "(תלת)", "to": "(תלתי)", "why": "read on the scan"},
+ {"para": 7, "from": "Töbtung", "to": "Tödtung", "why": "read on the scan"},
+ {"note": 55, "from": "γραμματεύς[?]", "to": "γραμματεύς", "why": "read on the scan"}
+],
 "11@84-92": [
  {"note": 59, "from": "Jer. פסוק זה כולו על שם שכינה נ׳. B. פסוק זה ברוח הקדש נאמר.", "to": "Jer. פסוק זה ברוח הקדש נאמר. B. פסוק זה כולו על שם שכינה נ׳.", "why": "read on the scan"},
  {"note": 63, "from": "את עבר", "to": "את עבד", "why": "read on the scan"},
