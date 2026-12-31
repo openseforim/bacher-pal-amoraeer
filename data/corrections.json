@@ -783,5 +783,8 @@
 "32@12-20": [
  {"para": 3, "from": "מִמֵתִים [?] l.", "to": "מִמֲתִים l.", "why": "read on the scan"},
  {"note": 60, "from": "שישבו [?] לברר", "to": "שישבו לברר", "why": "read on the scan"}
+],
+"35": [
+ {"para": 26, "from": "l. דייקנו", "to": "l. דיוקנו", "why": "read on the scan"}
 ]
 }
