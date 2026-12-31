@@ -22,6 +22,7 @@ JUDAICA = [ROOT.parent]
 SUP, NOTE = '<sup class="footnote-marker">', '<i class="footnote">'
 JOIN = {(3, 8), (6, 13), (5, 23), (9, 22), (11, 4), (11, 13), (11, 117), (12, 5), (12, 57), (24, 48), (27, 20), (28, 26), (28, 29), (28, 43), (28, 75), (29, 58), (30, 10),
         (37, 8), (38, 22), (44, 7), (45, 8), (48, 17), (48, 25), (50, 33), (51, 11), (56, 17), (57, 4), (57, 169), (57, 186), (58, 94)}   # (section, paragraph): the digital text begins a paragraph where only a page begins (no indent on the scan)
+DOUBLE = {11: 55, 12: 1, 37: 1, 41: 1, 58: 1}    # section -> first paragraph where "^{205_1}))" of the digital text gets one bracket (before: the pieces have the fix as a doubt)
 FRONT = {1: "VII", 22: "V", 36: "VII"}
 PAGE = re.compile(r"\[(?:I{2,3}, )?S\. ([\dIVX]+)\]")
 
@@ -112,6 +113,18 @@ def first_page(n: int):
     return next(p[-1] for k in range(n - 1, 0, -1) if (p := PAGE.findall(" ".join(itkin()[k]))))
 
 
+def single(text: str) -> str:
+    """The second bracket behind a note call goes out when no bracket is open: "wird^{205_1}))." -> one bracket."""
+    out, last = "", 0
+    for m in re.finditer(r"(\^\{\w+\}\))\)", text):
+        out += text[last:m.end(1)]
+        before = re.sub(r"\^\{\w+\}\)", "", out)
+        if before.count("(") > before.count(")"):
+            out += ")"
+        last = m.end()
+    return out + text[last:]
+
+
 def source(key: str) -> dict:
     main, notes, page = [], [], first_page(int(key))
     for t in itkin()[int(key)]:
@@ -126,6 +139,9 @@ def source(key: str) -> dict:
     for i in sorted((i for n, i in JOIN if n == int(key)), reverse=True):    # the page goes into the text
         x = main.pop(i - 1)
         main[i - 2]["text"] += f" [p. {x['page']}] {x['text']}"
+    for i, x in enumerate(main, 1):
+        if int(key) in DOUBLE and i >= DOUBLE[int(key)]:
+            x["text"] = single(x["text"])
     return {"main": main, "notes": notes, "meta": {"section": key}}
 
 

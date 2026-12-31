@@ -7,7 +7,7 @@ from pathlib import Path
 
 sys.stdout.reconfigure(encoding="utf-8")
 ROOT = Path(__file__).resolve().parents[1]
-SAME = [(r"\bShevi['’]it\b", "Sheviit"), (r"\bMe['’]ilah\b", "Meilah"), (r"\b[ḤC]h?ullin\b", "Chullin"), (r"\bPesaḥim\b", "Pesachim"), (r"\bTa['’]anit\b", "Taanit"), (r"\bPalestinian (?=Jews|Amoraim|schools|sages|scholars|teachers|aggadists|tradition)", "[?Palestinian] "), (r"\bblessed be he\b", "blessed be He"), (r"\bMat(?:y|i)a ben (?:Ḥarash|Ḥeresh)\b", "Mattiah ben Ḥeresh"), (r"\bMattiah ben Ḥarash\b", "Mattiah ben Ḥeresh"),
+SAME = [(r"\bGamliel\b", "Gamaliel"), (r"\bShevi['’]it\b", "Sheviit"), (r"\bMe['’]ilah\b", "Meilah"), (r"\b[ḤC]h?ullin\b", "Chullin"), (r"\bPesaḥim\b", "Pesachim"), (r"\bTa['’]anit\b", "Taanit"), (r"\bPalestinian (?=Jews|Amoraim|schools|sages|scholars|teachers|aggadists|tradition)", "[?Palestinian] "), (r"\bblessed be he\b", "blessed be He"), (r"\bMat(?:y|i)a ben (?:Ḥarash|Ḥeresh)\b", "Mattiah ben Ḥeresh"), (r"\bMattiah ben Ḥarash\b", "Mattiah ben Ḥeresh"),
         (r"\bAbba Shaul\b", "Abba Saul"), (r"\bNakdimon ben Gorion\b", "Nakdimon ben Gurion"), (r"\bAcre\b", "Akko"), (r"\bHagiographa\b", "Ketuvim"), (r"\bPappos\b", "Pappus"), (r"\b(evil|good) impulse\b", r"\1 inclination"), (r"<i>[Mm]inim</i>", "Minim"), (r"\bBeth?[ -][Hh]a-?m?[Mm]idrasch\b", "Bet ha-Midrasch"), (r"\bYoḥanan the Sandal-?maker\b", "Yoḥanan ha-Sandlar"),
         (r"\b(ff?)\.((?:</a>|\^\{\w+\}\))*)\.(?![.\s]*\.)", r"\1.\2"),      # "2:16 f.." at the end of a sentence
         (r"\b(?:[Tt]hirteen|13) rules\b", "Thirteen Rules"), (r"\bin human language\b", "in the language of human beings"),

@@ -1,0 +1,964 @@
+{
+ "main": [
+  {
+   "type": "heading",
+   "page": 552,
+   "sec": 16,
+   "para": 1,
+   "text": "<b>XV. Simlai.</b>"
+  },
+  {
+   "type": "body",
+   "page": 552,
+   "sec": 16,
+   "para": 2,
+   "text": "Gleich <i>Samuel b. Nachman</i> war Simlai^{552_1}) vorzugsweise Agadist, doch sind verhältnißmäßig nur wenige Beispiele seiner Agada in die Traditionslitteratur unter seinem Namen aufgenommen."
+  },
+  {
+   "type": "body",
+   "page": 552,
+   "sec": 16,
+   "para": 2,
+   "text": "Es scheint dies mit dem geringen persönlichen Ansehen zusammenzuhängen, welches Simlai in den Schulen Palästina's und Babyloniens genoß."
+  },
+  {
+   "type": "body",
+   "page": 552,
+   "sec": 16,
+   "para": 2,
+   "text": "Er gehörte beiden Ländern an, stammte aus Nahardea^{552_2}), wo sein Vater <i>Abba</i> einmal <i>Samuel</i>, den bedeutenden Astronomen, mit einer die Berechnung des Festkalenders betreffenden Frage in Verlegenheit brachte^{552_3}), und wohnte in <i>Lydda</i>^{552_4}), wo er sich wahrscheinlich [p. 553] schon früher niedergelassen hatte, von wo er aber nach Galiläa kam und zu dem greisen <i>Jannai</i> in näheres Verhältniß, als sein Diener, trat^{553_1})."
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 16,
+   "para": 2,
+   "text": "In demselben Vertrauensverhältniß stand er, wol später, zum Patriarchen <i>Jehuda</i> II^{553_2})."
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 16,
+   "para": 2,
+   "text": "Als der Letztere Simlai von seiner Neuerung, das Oel der Heiden für gestattet zu erklären, Mittheilung machte, sprach dieser die Hoffnung aus, daß er noch eine andere Neuerung, die Gestattung des Brodes der Heiden erleben werde^{553_3})."
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 16,
+   "para": 2,
+   "text": "Die babylonischen Schulen bekamen von der das Oel betreffenden Neuerung durch Simlai Kunde, der sie in Nisibis in öffentlicher Rede proclamirte."
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 16,
+   "para": 2,
+   "text": "Ein in Nisibis anwesender Jünger brachte die Nachricht davon zu <i>Rab</i> und <i>Samuel</i>, von denen der letztere sie ohne weiteres annahm, während Rab sich dagegen sträubte^{553_4})."
+  },
+  {
+   "type": "body",
+   "page": 553,
+   "sec": 16,
+   "para": 2,
+   "text": "Oeffentliche Lehrvorträge hielt Simlai wol auch anderwärts^{553_5}), und im babylonischen Talmud sind fast alle seine agadischen [p. 554] Aussprüche mit der Einführung דרש (er predigte) versehen^{554_1})."
+  },
+  {
+   "type": "body",
+   "page": 554,
+   "sec": 16,
+   "para": 2,
+   "text": "Wir lesen auch von einer halachischen, in's Eherecht gehörigen Entscheidung, die S. in Antiochien gab^{554_2})."
+  },
+  {
+   "type": "body",
+   "page": 554,
+   "sec": 16,
+   "para": 2,
+   "text": "Sonst ist nur wenig Halachisches von ihm erhalten^{554_3})."
+  },
+  {
+   "type": "body",
+   "page": 554,
+   "sec": 16,
+   "para": 2,
+   "text": "Es ist sehr bezeichnend, daß mit Ausnahme <i>Tanchum</i> b. <i>Chija</i>'s^{554_4}), Niemand als Tradent Simlai'scher Aussprüche genannt wird^{554_5})."
+  },
+  {
+   "type": "body",
+   "page": 554,
+   "sec": 16,
+   "para": 2,
+   "text": "Das scheint sein schon erwähntes geringes Ansehen zur Ursache zu haben."
+  },
+  {
+   "type": "body",
+   "page": 554,
+   "sec": 16,
+   "para": 2,
+   "text": "Es ist, als ob die schroffe und verletzende Weise, mit der einmal <i>Jonathan</i> b. <i>Eleazar</i> Simlai's Bitte, ihn Agada zu lehren, zurückgewiesen hatte^{554_6}), nachgewirkt und als ob Jeder sich davor gescheut hätte, seinen Namen mit dem Simlai's [p. 555] in Verbindung zu bringen^{555_1})."
+  },
+  {
+   "type": "body",
+   "page": 555,
+   "sec": 16,
+   "para": 2,
+   "text": "Um so beweiskräftiger für die Vertrauenswürdigkeit und Unbefangenheit der agadischen Ueberlieferung ist die Thatsache, daß sie uns Simlai's Aussprüche, wenn auch nicht so zahlreich wie von anderen gefeierten Agadisten, aber noch immer in beträchtlicher Menge erhalten hat."
+  },
+  {
+   "type": "body",
+   "page": 555,
+   "sec": 16,
+   "para": 3,
+   "text": "Die palästinensische Ueberlieferung hat besonders Simlai's Controversen mit den Vertretern des christlichen Dogmas aufbewahrt."
+  },
+  {
+   "type": "body",
+   "page": 555,
+   "sec": 16,
+   "para": 3,
+   "text": "Es wird eine Reihe von Fragen berichtet, welche die „Minim“ an Simlai richteten und die er schlagfertig beantwortete^{555_2}): 1. Im ersten Verse der Genesis wird die Erschaffung der Welt אלהים zugeschrieben, also einem mit einem Plural bezeichneten Wesen; wieviel göttliche Wesen haben denn die Welt erschaffen?"
+  },
+  {
+   "type": "body",
+   "page": 555,
+   "sec": 16,
+   "para": 3,
+   "text": "Antwort: Das Zeitwort, welches die Erschaffung aussagt, steht im Singular, sowol in Gen. 1, 1, als in Deut. 4, 32, und schließt eine Mehrheit im Schöpfer aus^{555_3})."
+  },
+  {
+   "type": "body",
+   "page": 555,
+   "sec": 16,
+   "para": 3,
+   "text": "2. Was bedeutet die Mehrzahl in dem die Erschaffung des [p. 556] Menschen einleitenden Schöpferworte (Gen. 1, 26)? Das beweist nichts für die Mehrheit im Schöpfer; denn die gleich darauf folgende Ausführung dieses Schöpferwortes (V. 27) wendet die Einzahl an."
+  },
+  {
+   "type": "body",
+   "page": 556,
+   "sec": 16,
+   "para": 3,
+   "text": "3. Was bedeutet die Dreiheit der Gottesnamen in Jos. 22, 22? Daß sie für eine Mehrheit in Gott nichts beweisen, zeigt das unmittelbar darauf folgende הוא יודע."
+  },
+  {
+   "type": "body",
+   "page": 556,
+   "sec": 16,
+   "para": 3,
+   "text": "4. Was bedeutet die Dreiheit der Gottesnamen in Ps. 50, 1? Auch diese beweist nichts, denn der Satz spricht von Gott nur in der Einzahl (דבר, ויקרא)."
+  },
+  {
+   "type": "body",
+   "page": 556,
+   "sec": 16,
+   "para": 3,
+   "text": "5. Was bedeutet אלהים קדושים in Jos. 24, 19? Die Pluralform des Adjectivums beweist nichts, denn die Fortsetzung des Satzes (אל קנוא הוא) geschieht im Singular."
+  },
+  {
+   "type": "body",
+   "page": 556,
+   "sec": 16,
+   "para": 3,
+   "text": "6. Was bedeutet אלהים קרובים, Deut. 4, 7? Die Pluralform beweist nichts, denn der Satz fährt im Singular fort: בכל קראנו אליו^{556_1})."
+  },
+  {
+   "type": "body",
+   "page": 556,
+   "sec": 16,
+   "para": 3,
+   "text": "In Bezug auf diese immer der fraglichen Bibelstelle selbst entnommene Widerlegung der christlichen Gegner sagte Simlai: Ueberall wo du eine Bibelstelle findest, [p. 557] die den Minim Gelegenheit zu Angriffen bietet, findest du die Antwort auf den Angriff daneben^{557_1})."
+  },
+  {
+   "type": "body",
+   "page": 557,
+   "sec": 16,
+   "para": 4,
+   "text": "Von den im babylonischen Talmud erhaltenen Aussprüchen Simlai's ist der über die Zahl der biblischen Gebote und deren durch die Propheten successive zu immer kürzerem Ausdruck gebrachten Grundgedanken mit Recht berühmt geworden."
+  },
+  {
+   "type": "body",
+   "page": 557,
+   "sec": 16,
+   "para": 4,
+   "text": "Dieser Ausspruch bildet ein Seitenstück zu dem Ausspruche <i>Hillel</i>'s über das Gebot der Nächstenliebe als Inbegriff aller Gebote der Thora; nur daß Simlai diesen Gedanken gleichsam historisch einkleidet und zeigt, wie die Propheten (und vor ihnen David) als Inbegriff dessen, was Israels Lehre von ihrem Bekenner fordert, eine immer geringer werdende Anzahl von religiösen, zumeist ethischen Fundamentalgeboten aufstellen, deren Erfüllung also als gleichwerthig mit der Erfüllung der zahlreichen Gebote der Thora zu gelten hat."
+  },
+  {
+   "type": "body",
+   "page": 557,
+   "sec": 16,
+   "para": 4,
+   "text": "Damit will Simlai natürlich nicht sagen, daß durch die Propheten die Gültigkeit der mosaischen Gebote aufgehoben werde, sondern daß in den von den Propheten als Bedingung des gottgefälligen Lebens aufgestellten Grundlehren der wesentliche Inhalt und die Grundlage der in so zahlreichen Geboten ausgeprägten mosaischen Lehre ihren kürzesten [p. 558] Ausdruck gefunden haben."
+  },
+  {
+   "type": "body",
+   "page": 558,
+   "sec": 16,
+   "para": 4,
+   "text": "Der Ausspruch lautet^{558_1}): Sechshundertdreizehn Gebote sind Moses offenbart worden, 365 Verbote, gleich der Anzahl der Tage des Sonnenjahres und 248 Gebote, gleich der Anzahl der Glieder des menschlichen Körpers^{558_2})."
+  },
+  {
+   "type": "body",
+   "page": 558,
+   "sec": 16,
+   "para": 4,
+   "text": "Es kam David und brachte sie auf eilf^{558_3}), nämlich die im 15. Psalme aufgezählten Bedingungen, unter denen der Mensch würdig ist, in Gottes Nähe zu weilen; dann kam Jesaia und brachte sie auf sechs, die ähnliche Aufzählung in Jes. 33, 15, Micha, und brachte sie auf drei, die in Micha 6, 8 genannten drei Dinge, welche Gott vom Menschen [p. 559] fordert; Jesaia kam nocheinmal und brachte sie auf zwei^{559_1}): die in Jes. 56, 1 genannten Vorbedingungen des nahenden göttlichen Heiles: „Recht beobachten und Wohlthun üben“; Amos kam und brachte sie auf eines: die in Amos 5, 4 dem Hause Israels verkündete Grundbedingung zum Leben: Gott suchen^{559_2}). —"
+  },
+  {
+   "type": "body",
+   "page": 559,
+   "sec": 16,
+   "para": 4,
+   "text": "Ein anderer Ausspruch Simlai's von allgemeiner Bedeutung und ähnlicher Tendenz wie der vorhergehende lautet: Die Thora lehrt in ihrem Anfange — an dem Beispiele Gottes — Uebung von Liebeswerken und ebenso an ihrem Ende: in ihrem Anfange erzählt sie, daß Gott die Nackten bekleidete (Gen. 3 21), an ihrem Ende erzählt sie, daß Gott dem Moses den letzten Liebesdienst erwies (Deut. 34, 6^{559_3})). —"
+  },
+  {
+   "type": "body",
+   "page": 559,
+   "sec": 16,
+   "para": 4,
+   "text": "Die Würde der Lehre verherrlicht folgender Ausspruch Simlai's: Ehe die Thora gegeben ward, war die Welt hoch im Range, als die Thora gegeben ward, da wurde die Welt gleichsam geringwerthig: [p. 560] die Welt wurde in sechs Tagen erschaffen (Exod. 20, 11), die Thora in vierzig Tagen gegeben (Exod. 14, 28, Deut. 9, 9), überwiegt der Werth der letzteren nicht den der ersteren?^{560_1})"
+  },
+  {
+   "type": "body",
+   "page": 560,
+   "sec": 16,
+   "para": 5,
+   "text": "Vom Gebete lehrte S.: Stets lasse der Mensch dem Gebete die Lobpreisung Gottes vorangehen, wie das Beispiel Moses lehrt: Deut. 3, 24 (Lobpreisung) und 25 (Gebet^{560_2})). —"
+  },
+  {
+   "type": "body",
+   "page": 560,
+   "sec": 16,
+   "para": 5,
+   "text": "Zum Sabbath."
+  },
+  {
+   "type": "body",
+   "page": 560,
+   "sec": 16,
+   "para": 5,
+   "text": "Im vierten Gebot des Dekalogs besagt das „Gedenke“ der einen Version (Exod. 20, 8), daß man des Sabbaths vor seinem Eintritte eingedenk sein möge, das „Bewahre“ der andern Version (Deut. 5, 12), daß man ihn beobachte, wann er eingetroffen ist^{560_3}). —"
+  },
+  {
+   "type": "body",
+   "page": 560,
+   "sec": 16,
+   "para": 5,
+   "text": "Ueberall, wo Unzucht überhandgenommen, kömmt eine menschenvernichtende Plage (ἀνδρολοιμός) über die Welt, welche die Guten und Bösen hinwegrafft^{560_4})."
+  },
+  {
+   "type": "body",
+   "page": 560,
+   "sec": 16,
+   "para": 6,
+   "text": "Zu Gen. 3, 6. Ewa überredete Adam mit vernunftgemäßen Gründen, mit ihr von der verbotenen Frucht zu essen^{560_5}). —"
+  },
+  {
+   "type": "body",
+   "page": 560,
+   "sec": 16,
+   "para": 6,
+   "text": "Meinst du [p. 561] etwa, daß dir, wenn ich allein sterbe, eine andere Ewa erschaffen wird?"
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "Es giebt keine Neuerschaffung mehr (Koh. 1, 9)."
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "Oder glaubst du, ohne mich, in ledigem Stande, fortleben zu können?"
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "„Die Welt ist nicht zur Verödung erschaffen“ (Jes. 45, 18). —"
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "Gen. 3, 14. Die Schlange hätte zu ihrer Vertheidigung Manches sagen können, so daß die durch sie Verführten sich an die Worte Gottes und nicht an die des Verführers hätten halten sollen."
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "Doch als Verführer hatte sie nicht den Anspruch darauf, daß der Richter (Gott) anstatt ihrer diesen Vertheidigungsgrund vorbringe^{561_1}). —"
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "Gen. 35, 11. „Volk und Versammlung von Völkern“."
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "Das deutet auf das ungesetzliche Heiligthum des Stammes Dan, wo das von Jakob stammende Volk, gleich den übrigen Völkern opfern wird; deshalb wird in Richter 18, 29 auf „Israel“ als den Vater Dans hingewiesen, denn als Jakob diesen Namen erhielt (V. 10), wurde ihm jene Weissagung zu Theil^{561_2}). —"
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "Gen. 50, 21. „Er redete zu ihrem Herzen“."
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "Er sagte ihnen: Ihr seid der Körper, ich bin das Haupt, wenn der Körper hin ist, wozu ist das Haupt gut^{561_3}). —"
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "Exod. 32, 13. Ein König hatte einen Freund, von dem er zehn kostbare Perlen in Verwahrung hatte."
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "Als der Freund gestorben war, traute der König sich seine Tochter zum Weibe an, und zwar mit zehn Perlen."
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "Diese Perlen giengen verloren und der König drohte in seinem Zorne seine junge Frau umzubringen."
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "Das hörte ihr Hochzeitsbeistand und sprach: O Herr und König, wenn sie auch deine zehn Perlen verloren hat, so erinnere dich dessen, daß du von ihrem Vater zehn andere Perlen in Verwahrung hast, mögen diese als Ersatz für jene gelten!"
+  },
+  {
+   "type": "body",
+   "page": 561,
+   "sec": 16,
+   "para": 6,
+   "text": "So sprach Moses vor Gott: Wenn sie auch den Bund der zehn Gebote verletzt haben, so sei der zehn Versuchungen eingedenk, mit denen du ihren Vater Abraham versucht [p. 562] hast!^{562_1}) —"
+  },
+  {
+   "type": "body",
+   "page": 562,
+   "sec": 16,
+   "para": 6,
+   "text": "Lev. 12, 1. So wie die Schöpfung des Menschen nach der der Thiere folgte, so folgen die ihn betreffenden Gesetze nach den Gesetzen über die Thiere (Lev. 11^{562_2})). —"
+  },
+  {
+   "type": "body",
+   "page": 562,
+   "sec": 16,
+   "para": 6,
+   "text": "15, 33. והדוה und nicht והנדה, weil die Thora das Weib, das ohnehin soviel zu leiden hat, nicht, nachdem sie die gesetzlichen Fristen ihrer Reinigung beobachtet als נדה (Verstoßene) bezeichnen will^{562_3}). —"
+  },
+  {
+   "type": "body",
+   "page": 562,
+   "sec": 16,
+   "para": 6,
+   "text": "Deut. 3, 25. Warum begehrte Moses so sehr, in's Land Kanaan zu kommen?"
+  },
+  {
+   "type": "body",
+   "page": 562,
+   "sec": 16,
+   "para": 6,
+   "text": "Hatte er es denn so nötig, von seiner Fülle zu genießen?"
+  },
+  {
+   "type": "body",
+   "page": 562,
+   "sec": 16,
+   "para": 6,
+   "text": "Moses sagte: Viele Gebote sind den Kindern Israels gegeben, die erst im Lande erfüllt werden können; ich möchte in's Land hineinkommen, damit diese Gebote durch mich erfüllt werden."
+  },
+  {
+   "type": "body",
+   "page": 562,
+   "sec": 16,
+   "para": 6,
+   "text": "Da sagte ihm Gott: Du begehrst den Lohn für diese nur dort erfüllbaren Gebote, ich rechne es dir so an, als hättest du sie geübt."
+  },
+  {
+   "type": "body",
+   "page": 562,
+   "sec": 16,
+   "para": 6,
+   "text": "Darauf ist anzuwenden Jes. 53, 12^{562_4}). —"
+  },
+  {
+   "type": "body",
+   "page": 562,
+   "sec": 16,
+   "para": 6,
+   "text": "Deut. 4, 41. Gott sprach zu Reuben: Du warst der Erste, der für die Rettung eines Menschenlebens eintrat (Gen. 37, 20), so soll die erste der zur Rettung bedrohter Menschenleben bestimmten Zufluchtsstädte aus deinem Gebiete abgesondert werden!^{562_5}) —"
+  },
+  {
+   "type": "body",
+   "page": 562,
+   "sec": 16,
+   "para": 6,
+   "text": "Zu I Kön. 18, 30 ff."
+  },
+  {
+   "type": "body",
+   "page": 562,
+   "sec": 16,
+   "para": 6,
+   "text": "Wie durfte Elija auf einem Höhenaltar opfern?"
+  },
+  {
+   "type": "body",
+   "page": 562,
+   "sec": 16,
+   "para": 6,
+   "text": "Ein Gotteswort hieß ihn so thun; denn er sagt in seinem Gebete (V. 36): „und gemäß deinem Worte habe ich gehandelt“^{562_6}). [p. 563] —"
+  },
+  {
+   "type": "body",
+   "page": 563,
+   "sec": 16,
+   "para": 6,
+   "text": "Zu Amos 5, 18. Hahn und Fledermaus erwarteten das Tageslicht; da sagte der Hahn zur Fledermaus: Ich erwarte das Tageslicht, denn es ist mein Licht, wozu aber soll dir das Licht?^{563_1}). —"
+  },
+  {
+   "type": "body",
+   "page": 563,
+   "sec": 16,
+   "para": 6,
+   "text": "Hoh. 3, 7 geht auf die zum Zwecke des Tempeldienstes bestehenden Abtheilungen^{563_2}): מטתו שלשלמה „Die Stämme“ (מַטוֹתיו, vgl. Hab. 3, 9) des Königs, „dessen der Friede ist“ (Gott), „sechzig“ Helden d. i. Abtheilungen (24 der Priester, I Chr. 24, 24 der Leviten, I Chr. 25, 12 Monatsabtheilungen, I Chr. 27) „umgeben sie“, „von den Helden Israels“, die übrigen in Jerusalem anwesenden Mitglieder des hohen Rathes und der Lehrhäuser; „Alle Schwertumgürtet“, d. i. Gottes Preis verkündend, nach Ps. 149, 6, „geübt für den Kampf“ der Thora."
+  },
+  {
+   "type": "body",
+   "page": 563,
+   "sec": 16,
+   "para": 7,
+   "text": "Jes. 26, 10. „Möge er Gnade finden“, sprach Isaak, als er Esau zu segnen wünschte."
+  },
+  {
+   "type": "body",
+   "page": 563,
+   "sec": 16,
+   "para": 7,
+   "text": "„Er ist ein Frevler“, war Gottes Antwort."
+  },
+  {
+   "type": "body",
+   "page": 563,
+   "sec": 16,
+   "para": 7,
+   "text": "„Hat er nicht Gerechtigkeit gelernt?“"
+  },
+  {
+   "type": "body",
+   "page": 563,
+   "sec": 16,
+   "para": 7,
+   "text": "Hat er nicht seine Eltern geehrt?^{563_3})"
+  },
+  {
+   "type": "body",
+   "page": 563,
+   "sec": 16,
+   "para": 7,
+   "text": "Aber „er wird im Lande der Gerechtigkeit freveln!“"
+  },
+  {
+   "type": "body",
+   "page": 563,
+   "sec": 16,
+   "para": 7,
+   "text": "Er wird dereinst seine Hand gegen das Heiligthum ausstrecken!"
+  },
+  {
+   "type": "body",
+   "page": 563,
+   "sec": 16,
+   "para": 7,
+   "text": "So lasse ihm wenigstens, betete Isaak, Fülle des Wohlstandes zu Theil werden in dieser Welt, „und nicht sehe er die Erhabenheit des [p. 564] Ewigen“ in der Zukunft!"
+  },
+  {
+   "type": "body",
+   "page": 564,
+   "sec": 16,
+   "para": 7,
+   "text": "Darauf segnete er ihn (Gen. 27, 37): Von den fettesten Gegenden der Erde sei dein Wohnsitz!^{564_1}). —"
+  },
+  {
+   "type": "body",
+   "page": 564,
+   "sec": 16,
+   "para": 7,
+   "text": "Ps. 80, 6. Die Gemeinde Israels spricht: Herr der Welten, um der „drei Thränen willen“, die jener Frevler vergossen hat (Gen. 27, 38), hast du ihn zum Herrn über die Welt gemacht und ihm Wohlstand in dieser Welt verliehen; wenn du die Schmach deiner Kinder und ihre täglich fließenden Thränen erblickst, um wie vieles eher solltest du uns Heil zukommen lassen!^{564_2})."
+  },
+  {
+   "type": "body",
+   "page": 564,
+   "sec": 16,
+   "para": 8,
+   "text": "Das Gericht über die Völker^{564_3})."
+  },
+  {
+   "type": "body",
+   "page": 564,
+   "sec": 16,
+   "para": 8,
+   "text": "Dereinst bringt Gott die Thora, legt sie in seinen Schooß und spricht: Wer sich mit ihr beschäftigt hat, komme und nehme seinen Lohn!"
+  },
+  {
+   "type": "body",
+   "page": 564,
+   "sec": 16,
+   "para": 8,
+   "text": "Da „kommen die Völker in Durcheinander“ (Jes. 43, 9), Gott aber spricht: Es komme jede Nation für sich mit ihren Schriftgelehrten „es mögen sich die Reiche versammeln“ (ib. לאמים wie in Gen. 25, 23)."
+  },
+  {
+   "type": "body",
+   "page": 564,
+   "sec": 16,
+   "para": 8,
+   "text": "Zuerst kömmt Rom und Gott fragt: Womit habt ihr euch beschäftigt?"
+  },
+  {
+   "type": "body",
+   "page": 564,
+   "sec": 16,
+   "para": 8,
+   "text": "Wir haben — so lautet die Antwort — viele Gassen eingerichtet, viele Bäder gebaut, viel Gold und Silber angehäuft, und Alles nur um Israels [p. 565] willen, damit es sich mit der Thora beschäftige."
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "Darauf Gott: Ihr Thoren, was ihr gethan, habt ihr zur Befriedigung euerer Lust gethan^{565_1}), das Gold und Silber aber gehört mir (Chaggai 2, 8), „wer von euch kann diese künden“ (Jes. ib.), die Lehre, welche als „diese“ bezeichnet ist (Deut 4, 44)."
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "Bestürzt entfernt sich Rom und eintritt Persien."
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "Womit habt ihr euch beschäftigt?"
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "Wir haben viele Brücken erbaut, viele Städte erobert, viele Kriege geführt, und alles nur um Israels willen ..."
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "Darauf Gott: Die Brücken habt ihr erbaut, um Zoll einzunehmen, Städte erobert, um ihnen Frohndienst aufzulegen, die Kriege habe ich entschieden (Exod. 15, 3)."
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "„Wer von euch kann diese künden?“ —"
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "So kommen nach einander auch die anderen Völker."
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "Sie entschuldigen ihre Unkenntniß der Lehre damit, daß sie dieselben nicht wie Israel von Gott empfangen hätten."
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "„So mögen sie uns die ersten hören lassen“, lasset hören, wie ihr die ersten der Noach gegebenen sieben Gebote erfüllt habet!"
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "Die Völker fragen nun: Wie haben die Israeliten, denen die Thora offenbart wurde, sie erfüllt?"
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "Gott erwiedert: Ich zeuge für sie."
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "Kann ein Vater für seinen Sohn (Exod. 4, 22) zeugen?"
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "So sollen Himmel und Erde zeugen!"
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "Diese — entgegneten die Völker — sind nicht unbetheiligte Zeugen, ihr Bestand hängt von der Erfüllung der Thora durch Israel ab (Jer. 33, 25^{565_2}))."
+  },
+  {
+   "type": "body",
+   "page": 565,
+   "sec": 16,
+   "para": 8,
+   "text": "So mögen denn aus euch selbst, so spricht Gott zu den Völkern, Zeugen für Israels Glaubenstreue auftreten; Nimrod zeuge für Abraham, der sich weigerte den Götzen zu dienen, Laban für Jakob, der sich vom Raube fernhielt, das Weib Potiphars für Joseph, der sich nicht zum Ehebruche verführen ließ, Nebukadnezar [p. 566] für Chananja, Mischael und Azarja, die sein Bild nicht anbeteten, Darjawesch für Daniel, der am Gebete festhielt, Eliphaz, Bildad, Zophar zeugen für Israel!^{566_1})"
+  },
+  {
+   "type": "body",
+   "page": 566,
+   "sec": 16,
+   "para": 8,
+   "text": "„Sie mögen selbst ihre Zeugen geben, damit Jene gerechtfertigt werden, sie selbst das Zeugniß hören und sagen: Wahrheit!“"
+  },
+  {
+   "type": "body",
+   "page": 566,
+   "sec": 16,
+   "para": 8,
+   "text": "Herr der Welt — flehen die Völker — gieb uns die Thora von neuem, damit wir sie üben!"
+  },
+  {
+   "type": "body",
+   "page": 566,
+   "sec": 16,
+   "para": 8,
+   "text": "Ihr Thoren, ruft Gott, wer am Rüsttag zum Sabbath sich bemüht hat, der wird am Sabbath zu essen haben, wer sich am Rüsttag nicht bemüht hat, woher sollte er am Sabbath essen?"
+  },
+  {
+   "type": "body",
+   "page": 566,
+   "sec": 16,
+   "para": 8,
+   "text": "Trotzdem habe ich ein leichtes Gebot, das der Laubhütte, gehet hin und übet es^{566_2})."
+  },
+  {
+   "type": "body",
+   "page": 566,
+   "sec": 16,
+   "para": 8,
+   "text": "Da giengen sie hin und verfertigten sich jeder eine Hütte auf seinem Dache."
+  },
+  {
+   "type": "body",
+   "page": 566,
+   "sec": 16,
+   "para": 8,
+   "text": "Als aber die Sonnengluth ihnen lästig wurde, verließen sie mit trotzender Verachtung die Laubhütten und sprachen (Ps. 2, 2): „laßt uns zerreißen ihre Bande, von uns werfen ihre Fesseln!“"
+  },
+  {
+   "type": "body",
+   "page": 566,
+   "sec": 16,
+   "para": 8,
+   "text": "Aber „der im Himmel Thronende lacht, der Herr spottet ihrer; dann redet er zu ihnen in seinem Zorne, und in seinem Grimme schreckt er sie!“^{566_3})"
+  }
+ ],
+ "notes": [
+  {
+   "marker": "^{552_1})",
+   "page": 552,
+   "text": "So wird der Name (שמלאי, auch שמליי) traditionell ausgesprochen; das beruht wahrscheinlich auf der Ableitung des Namens von שִׂמְלָה, Gewand. Bestünde diese übliche Aussprache nicht, müßte man Samlai sprechen, da dieser Name in Ezra 2, 46 (nach dem Kethib, Keri: Salmai) vorkömmt, während Neh. 7, 48 dafür שַׂלְמַי hat. Eine andere Form dieses Namens findet sich bei einem edomitischen König (שַׂמְלָה), Gen. 36, 36."
+  },
+  {
+   "marker": "^{552_2})",
+   "page": 552,
+   "text": "<i>Jonathan</i> sagt ihm (s. oben S. 60): את נהרדעאי ודר בדרום, j. Pesach. 32 a, unt. Diese Version verdient eher angenommen zu werden, als die in b. Pesach. 62 b: את בלוד ומותבך בנהרדעא, da Simlai's Vater <i>Abba</i>, wie aus der nächsten Anm. zu ersehen ist, mit <i>Samuel</i> an einem Orte wohnte, also in Nahardea."
+  },
+  {
+   "marker": "^{552_3})",
+   "page": 552,
+   "text": "Rosch Hasch. 20 b ob.: אמר ליה אבא אבוה דר׳ שמלאי לשמואל. Daß dieser <i>Abba</i> kein unbedeutender Mensch war, ergiebt sich aus dem Ton des Gesprächs. Als Samuel seine Frage nicht zu beantworten wußte, sagte er ihm: Nachdem du dieses nicht weißt, wird es auch noch andere Dinge — in der Lehre von der Neumondbestimmung — geben, die du nicht weißt. Lange nachher sandte der nach Palästina ausgewanderte <i>Zeira</i> eine Botschaft nach Babylonien, die auch eine Beantwortung jener Frage des Vaters Simlai's enthielt. Im Namen <i>Samuels</i> tradirt Simlai merkwürdigerweise eine Regel zur Neumondbeobachtung, welche zu der von Simlai's Vater Samuel vorgelegten Frage gehört, Pesikta 54 b, Pes. r. c. 15 (78 a)."
+  },
+  {
+   "marker": "^{552_4})",
+   "page": 552,
+   "text": "S. Anm. 2. In dem Aboda zara 36 a zu findenden Gespräche zwischen <i>Rab</i> und <i>Samuel</i> bezeichnet ihn Rab als שמלאי לודאה. In j. Ab. zara 41 d heißt es dafür: שמלאי הדרומי."
+  },
+  {
+   "marker": "^{553_1})",
+   "page": 553,
+   "text": "Baba Bathra 111 a: מסתמיך ואזיל ר׳ ינאי אכתפיה דר׳ שמלאי שמעיה (s. oben S. 35)."
+  },
+  {
+   "marker": "^{553_2})",
+   "page": 553,
+   "text": "Ab. zara 37 a: מסתמיך ואזיל ר׳ יהודה נשיאה אכתפיה דר׳ שמלאי שמעיה."
+  },
+  {
+   "marker": "^{553_3})",
+   "page": 553,
+   "text": "Ab. zara ib.: אמר ליה בימינו תתיר את הפת."
+  },
+  {
+   "marker": "^{553_4})",
+   "page": 553,
+   "text": "J. Ab. zara 41 d (j. Sabb. 3 d), b. Ab. zara 36 a. Dem Berichte im Jeruschalmi scheint die Annahme zu Grunde zu liegen, daß der Patriarch <i>Jehuda</i>, der das Oel gestattete, <i>Jehuda</i> I, der Lehrer <i>Rab's</i> war; denn nur so ist zu verstehen, was Rab in den Mund gelegt ist: Noch während ich dort (in Palästina, beim Patriarchen) war, wußte ich, wer jene Neuerung angeregt hat: Simlai der Lyddenser. Diese Rab zugeschriebene Aeußerung hat zur thatsächlichen Grundlage die im bab. Talmud erzählte Anregung, welche Simlai, allerdings ohne Erfolg, dem Patriarchen gab, er möge das Brot der Heiden gestatten."
+  },
+  {
+   "marker": "^{553_5})",
+   "page": 553,
+   "text": "Daß kein Widerspruch zwischen der Lehre und dem Leben des Volkslehrers obwalten dürfe, lehrte Simlai in sehr eindrucksvoller Weise an Hosea 2, 7 anknüpfend, Deut r. c. 2 (nach dem oben S. 533, A. 8 gebrachten Ausspruche <i>Sam. b. Nachman's</i>): Wann werden die Worte der Lehrenden zur Schande in den Augen des gemeinen Volkes (הובישה הורתם) החכם יושב ודורש בציבור לא תלוה ברבית והוא מלוה בר׳ לא תגזול והוא גוזל לא תגנוב והוא גונב. S. eine ähnliche Deutung zu Hos. 2, 7, von <i>Bezalel</i>, Ruth r. c. 1 Anf."
+  },
+  {
+   "marker": "^{554_1})",
+   "page": 554,
+   "text": "Im palästinensischen Talmud wird nur eine Predigt S.'s erwähnt, Pea 21 b oben (כד דרשיה ר\"ש בציבורא, in Pes. r. c. 23, 115 b dafür: כד דרשה בטבריה)."
+  },
+  {
+   "marker": "^{554_2})",
+   "page": 554,
+   "text": "Kidduschin 64 d unt.: הורי ר\"ש באנטוכיא."
+  },
+  {
+   "marker": "^{554_3})",
+   "page": 554,
+   "text": "Pesachim Ende (121 b) wird erzählt, S. habe bei der Ceremonie der Erstgeborenenlösung in einer an ihn gerichteten Frage betreffs der Benediktionen keinen Bescheid zu geben gewußt und habe dann im Lehrhause darüber eine Frage gestellt. Mehrere Halachasätze von allgemeinerem Interesse tradirt in seinem Namen <i>Tanchum</i> b. <i>Chija</i> (s. oben S. 131): j. Berach. 9 d oben (j. Gittin 47 b), über den Segen, den Priester in einer nur von aharonidischen Familien bewohnten Stadt zu sprechen haben (sie „sollen die Brüder in Nord und Süd segnen, und ihre eigenen Frauen und Kinder das Amen dazu sprechen“); j. Schekalim 4, 4 (48 a) über die Besoldung der Correctoren des im Tempel aufbewahrten Bibelexemplars; b. Moed Katon 16 b unt.: „<i>Tanchum</i> b. Ch. aus <i>Akko</i> im Namen <i>Jakob</i> b. <i>Acha</i>'s im Namen S.'s“, über den Bann, den ein Weisenjünger zur Wahrung der eigenen Würde verhängt."
+  },
+  {
+   "marker": "^{554_4})",
+   "page": 554,
+   "text": "S. die vorige Anm. In Num. r. c. 11 (§ 3 g. E.), wird die Stelle aus j. Schekalim wiedergegeben und dabei die Angabe ר' תנחום בר' חייא בשמיה דר\"ש durch Irrthum eines Abschreibers zu: ר' תנחום בר' חתניה דר' שמלאי. Daß dies nicht etwa die ursprüngliche Leseart war, beweisen die übrigen in der vor. Anm. citirten Stellen. Vielleicht war auf den Irrthum der Umstand von Einfluß, daß einige Sätze vorher ein ר' מנחם חתניה דר' אלעזר בר' אבינא genannt ist."
+  },
+  {
+   "marker": "^{554_5})",
+   "page": 554,
+   "text": "Nur Sanh. 8 a wird die Deutung S.'s zu Deut. 1, 16 von <i>Eleazar</i> (b. <i>Pedath</i>) tradirt, doch fehlt diese Angabe in Handschriften und anderen alten Zeugen (s. D. Sofrim z. St)."
+  },
+  {
+   "marker": "^{554_6})",
+   "page": 554,
+   "text": "S. oben S. 60. Als Simlai diese Bitte an <i>Jonathan</i> richtete, war er kein Anfänger mehr, sondern kam aus dem Süden, wo er von den dortigen Agadisten (s. oben S. 125) in die agadische Kunst eingeführt worden war. Es war schon S. 60 erwähnt daß eine Erklärung <i>Jonathan</i>'s zu Prov. 13, 23 durch eine Frage Simlai's veranlaßt wurde. Es ist noch zu bemerken, daß Jonathan's Lösung des in Hosea 2, 1 gefundenen Widerspruches in einer anderen Quelle Simlai zugeschrieben ist (s. oben S. 76. Anm. 3)."
+  },
+  {
+   "marker": "^{555_1})",
+   "page": 555,
+   "text": "Auch als Tradent früherer Agadasätze kömmt Simlai fast gar nicht vor. In dem einzigen Falle, in welchem Simlai Agada eines Tannaiten tradirt (<i>Eleazar</i> b. <i>Simon</i>'s), Sanh. 98 a, vgl. Sabb. 139 a ist sein Name sonderbarerweise zu ר' מלאי verstümmelt worden."
+  },
+  {
+   "marker": "^{555_2})",
+   "page": 555,
+   "text": "Jer. Berach. 12 d unt.: המינים שאלו את ר' שמלאי . . . אמר להם . . . חזרו ושאלו אותו; Gen. r. c. 8 g. E. ebenso, doch ohne 4 und 6, welche Fragen im Grunde nur Doppelgänger zu 3 und 5 sind. Nr. 5 findet sich auch in Tanch. קדושים Anf. (B. 4), Tanch. B. בראשית 7, und auf Deut. 4, 33 übertragen in Exod. r. c. 29 Anf. (daraus im Midr. Konen, B. H. V, 68); Nr. 4 Sch. tob zu Ps. 50, 1. In Deut. r. c. 2 sind die Nummern 1, 2 und 6 zu einem fortlaufenden Gespräch verbunden und erweitert."
+  },
+  {
+   "marker": "^{555_3})",
+   "page": 555,
+   "text": "Bei dieser ersten Frage gehen die Minim nicht vom Bibelverse aus, sondern geben ihr die vexatorische Form: כמה אלוהות בראו את העולם; Simlai antwortet mit einer feinen Wendung (nach Deut. 4, 32): „Fraget nicht mich, sondern fragen wir zusammen die ersten Tage“, d. i. suchen wir vereint die Antwort in dem Bericht der heiligen Schrift über die Weltschöpfung. In Deut. r. ist der Ausgangspunkt des Gespräches genauer umschrieben, als in den anderen Quellen: . . כמה רשויות בראו את העולם? אני ואתם נשאל לששת ימי בראשית . . . מי כתיב בראשית ברא אלוה ב' ב' אלהים כתיב . .; sie setzen nun die Fragen auch hinsichtlich der übrigen Verse in Gen. 1 fort, in denen אלהים vorkömmt und werden immer mit dem Hinweise auf das Verbum im Singular widerlegt; als sie nun zu Gen. 1, 26 (Nr. 2) gelangen, freuen sie sich eines so guten Belegverses, werden aber auf die angegebene Weise widerlegt. Deut. 4, 32 mit seinem ברא אלהים kommt in dieser Version des Gespräches als Argument gar nicht vor und ist neben Gen. 1, 1 eigentlich auch überflüssig. In Tanch. B. ברא' 7 ist der Anfang des Gespräches ebenfalls gegeben, doch sagt Simlai nur: אני ואתה נשאל את התורה."
+  },
+  {
+   "marker": "^{556_1})",
+   "page": 556,
+   "text": "Den Schülern, die bei dem Gespräche anwesend zu denken sind, genügen — mit Ausnahme von 1 — die einfachen Antworten Simlai's nicht und sie fordern ihn auf: לאלו דחית בקנה ולנו מה אתה משיב (vgl. <i>Jochanan</i> b. <i>Zakkai</i>, Ag. d. T. I, 41). Es ist nun für den Geist der agadischen Schriftauslegung höchst bezeichnend, welche Deutungen Simlai zu den einzelnen Stellen bietet, um auch seine jüdischen Hörer zu befriedigen. Zu 2 wendet er denselben Gedanken an, mit dem nach Gen. r. c. 22 <i>Ismael</i> im Gespräche mit <i>Akiba</i> den Ausdruck את י\"י in Gen. 4, 1. gedeutet hatte: der Plural in Gen. 1, 26 deutet auf das Zusammenwirken beider Eltern und Gottes bei der künftigen Zeugung des Menschen. (In einem der erst jüngst veröffentlichten Tagebuchblätter <i>Lenau</i>'s — L. A. <i>Frankl</i>, N. Fr. Presse vom 7. Mai 1891 — heißt es: „Eine wahre Ehe ist eine lebendige Dreifaltigkeit. Das Eine sind die beiden liebenden Gatten, das Zweite ist Gott, das dritte das künftige Kind“). Vgl. <i>Jochanan</i>'s Deutung zu Koh. 4, 9, oben S. 313. — Zu 3: Die Dreiheit der Gottesnamen gleicht den drei Namen, mit denen man den römischen Kaiser zu bezeichnen pflegt: βασιλεύς, Caesar, Augustus; ebenso erinnert er zu 4 an die drei Benennungen, die den Baumeister bezeichnen: בנאי, אומן, Architekt. Zu 5: קדושים zeigt an, daß Gott mit allen Arten der Heiligkeit heilig ist, ebenso zu 6: קרוב בכל מיני קריבות. Bei 5 ist die den Schülern gegebene Antwort nicht Simlai selbst zugeschrieben, sondern es werden die Aussprüche anderer Amoräer citirt (Jer.: Jizchak und Judan im Namen Acha's, Tanch.: Berechja — im Namen Abba's — und Acha b. Chanina). In der Version des Exod. r. ist mißverständlicher Weise קול אלהים, Deut. 4, 33, Gegenstand der Frage und die Antwort an die Schüler <i>Levi</i> zugeschrieben: der Ausdruck — statt קול י\"י — bezeichnet die den verschiedenen Hörern sich anpassenden verschiedenen Stimmen der göttlichen Offenbarung (s. oben S. 464)."
+  },
+  {
+   "marker": "^{557_1})",
+   "page": 557,
+   "text": "Gen. r. c. 8: בכל מקום שאתה מוצא פתחון פה למינין אתה מוצא תשובה בצדה; j. Berach. 12 d: כל מקום שפקרו המינים תשובתן בצידן. In Tanch. קדושים heißt es (zu Jos. 24, 14): פסוק זה פתח הוא למינין שנראה כשתי רשויות. In b. Sanh. 38 b sagt <i>Jochanan</i> dasselbe (wie im Jerusch.), als Beispiele bringt er auch 2 und 6 der Simlai'schen Nummern. S. oben S. 257."
+  },
+  {
+   "marker": "^{558_1})",
+   "page": 558,
+   "text": "Makkoth 23 b unt. דרש ר' שמלאי. Der Ausspruch ist durch verschiedene Deutungen zu den einzelnen citirten Bibelstellen erweitert, die nicht ursprünglich zu ihm gehören. In einer von allen solchen Zuthaten freien und auch einige Abweichungen enthaltenden — jedoch wol vom bab. Talmud abhängigen — Form findet sich der Ausspruch in Tanch. שופטים Ende (B. 10), eingeleitet mit אמר ר' שמלאי. In einem Anhange zum Sch. tob zu Ps. 17 (<i>Buber</i> läßt ihn aus) hat auch unser Ausspruch aus dem bab. Talmud auszugsweise eine Stelle gefunden, doch mit der Einführung: דרש רבא. Vielleicht hieß es im Talmudtexte, aus dem dieser Anhang geschöpft hat: דרש רבא ואיתימא ר' שמלאי."
+  },
+  {
+   "marker": "^{558_2})",
+   "page": 558,
+   "text": "In Tanch. fehlt die Eintheilung in Gebote und Verbote. Die biblische Begründung der Zahl 613 durch <i>Hamnuna</i> geht nach palästin. Quellen auf <i>Josua</i> b. <i>Levi</i> zurück (s. oben S. 178, A. 7). In Exod. r. c. 33 g. E. lesen wir: דרש ר' שמלאי תרי\"ג מצות נתנו לישראל על ידי משה, darauf folgt, was im Talmud <i>Hamnuna</i> zugeschrieben ist. Der Sinn der beiden kleineren Zahlen wird in Pesikta 101 a von <i>Jehuda</i> b. <i>Simon</i> angegeben (daraus anonym Midr. Mischle zu c. 31): Jedes Glied sagt dem Menschen: ich bitte dich, übe mit mir dieses Gebot aus; jeder Tag spricht zum Menschen: ich bitte dich, übertritt nicht an mir dieses Verbot! Die Zahl der Gebote und Verbote findet sich auch bei <i>Jochanan</i> zu Ps. 76, 9 (oben S. 268)."
+  },
+  {
+   "marker": "^{558_3})",
+   "page": 558,
+   "text": "בא דוד והעמידן על י\"א. So lautet der Ausdruck auch bei den übrigen Absätzen. Er bedeutet successive Verminderung, wofür ein gutes Beispiel das vom <i>Vater Samuels</i> in der Leichenrede über seinen Freund <i>Levi</i> b. <i>Sisi</i> angewendete Gleichniß bietet (j. Berach. 5 c, Koh. r. zu 12, 13): Ein König hatte einen Weinberg, dessen hundert Weinstöcke im Jahre hundert Faß Wein brachten; allmählich vermindert sich die Zahl der Weinstöcke: עמד על חמשים עמד על ארבעים . . . עמד על עשר ע' על אחד, ohne daß der Ertrag an Wein weniger wurde, so daß schließlich der eine Weinstock soviel Wein gab, als früher die vielen und er dem Könige so lieb wurde, wie der ganze Weinberg."
+  },
+  {
+   "marker": "^{559_1})",
+   "page": 559,
+   "text": "חזר ישעיה והעמידן על שתים, nicht — wie <i>Grätz</i> IV, 265 übersetzt — „der zweite Jesaia habe sie auf zwei zurückgeführt“, da Simlai von einem zweiten Jesaia nichts wußte. In Tanch. fehlt der ganze Passus."
+  },
+  {
+   "marker": "^{559_2})",
+   "page": 559,
+   "text": "In Tanch. heißt es: בא עמוס והעמידן על שתים, wahrscheinlich ist das ein Ueberrest des ausgefallenen Passus über Jes. 56. Im Talmud folgt nun ein Einwand gegen die Anwendbarkeit des Amosverses durch <i>Nachman</i> b. <i>Jizchak</i>, in Folge dessen dann an seine Stelle Habakkuk 2, 4 gesetzt wird, wo als einziges Erforderniß für den Frommen, daß er lebe, sein Glaube genannt wird. Dieser durch den Einwand eines Späteren hervorgerufene neue Abschluß des Simlai'schen Ausspruches darf nicht als ursprünglicher Bestandtheil desselben, sondern nur als Berichtigung betrachtet werden. In Schocher tob wird dieser Schlußsatz so eingeleitet: בא חבקוק גם הוא והעמידן על אחת, eine willkürliche Einfügung des Satzes in den Context des Ganzen. In Tanch. war eine solche Einfügung unnötig, da dort der Amosvers, wie bemerkt, als zwei Grundideen enthaltend citirt ist. — Es sei noch darauf hingewiesen, daß nach Seder Olam c. 20 Anf. Jesaia, Amos und Micha נתנבאו בברק אחד; s. auch oben S. 259."
+  },
+  {
+   "marker": "^{559_3})",
+   "page": 559,
+   "text": "Sota 14 a: דרש ר\"ש תורה תחלתה גמילות חסדים וסופה ג\"ח . . . Im palästinensischen Midrasch ist der Ausspruch in erweiterter Form erhalten; in Koh. r. zu 7, 2 Anf. (der babyl. Version am nächsten, aber als Autor <i>Berechja</i> genannt): גמילות חסדים בתורה בראשה ובאמצעה ובסופה; „in ihrer Mitte“, nämlich: Gott besucht den kranken Abraham (Gen. 18, 1) In Tanchuma B. וירא 1: אמר ר\"ש מבקש אתה לידע שכל דרכיו של הקב\"ה חסד בראשה של תורה . . . ובסופה . . . ובאמצעה . .; anstatt Gen. 3, 21, wird Gen. 2, 22 angeführt (die Liebesthat des „Schmückens der Braut“ s. Ag. d. T. II, 108, 2). In Sch. tob zu Ps. 25, 10 אמר ר\"ש מצינו שהקב\"ה מקשט כלות ומבקר חולים וקובר מתים, inhaltlich dasselbe was in Tanch. B. In Gen. r. ebenso, nur geht noch ein Viertes voran: מברך חתנים, nach Gen. 1, 28."
+  },
+  {
+   "marker": "^{560_1})",
+   "page": 560,
+   "text": "Pesikta r. c. 21 (110 a), בכבוד גדול היה העולם עד שלא ניתנה התורה משנ' הת' כביכול נעשה העולם זוללה . . . Dazu das Gleichniß von der Wage, in deren eine Wagschale 6 Unzen, in die andere 40 Unzen gelegt werden: לא ארבעים מכריעים ששה. Vgl. Aehnliches bei <i>Jochanan</i>, oben S. 221, A. 3."
+  },
+  {
+   "marker": "^{560_2})",
+   "page": 560,
+   "text": "Berach. 32 b, Ab. zara 7 b: דרש ר\"ש לעולם יסדר שבחו של הקב\"ה ואח\"כ יתפלל . . ."
+  },
+  {
+   "marker": "^{560_3})",
+   "page": 560,
+   "text": "Pesikta r. c. 23 (115 b) זוכרהו עד שלא יבוא שומרהו משיבוא, dazu die Erzählung wie <i>Schammai</i> schon am Beginn der Woche zum nächsten Sabbath Vorbereitungen macht (vgl. Beza 16 a). — Als Simlai einmal in Tiberias (so in Pes. r.) den Ausspruch <i>Chanina</i>'s (oben S. 13) vortrug, daß man für den Sabbath ein anderes Gewand haben müße, als für alle Tage, weinten die Zuhörer und riefen: Rabbi, wir besitzen nur ein Gewand für Sabbath und Wochentage. Darauf belehrte er sie, daß man für den Sabbath wenigstens etwas am Gewande ändern müße. J. Pea 21 b ob., Ruth r. zu 3, 3, Pesikta r. ib. (nach כך דרשה ist ר' שמלאי ausgefallen)."
+  },
+  {
+   "marker": "^{560_4})",
+   "page": 560,
+   "text": "Jer. Sota 17 a, Gen. r. c. 26, Lev. r. c. 23: בכל מקום שאתה מוצא זנות אנדרולומוסיא באה לעולם והורגת טובים ורעים. In Tanch. בראש' g. E. שנו רבותינו בעון זמה א' בא' לעולם וספה הטובים והרעים."
+  },
+  {
+   "marker": "^{560_5})",
+   "page": 560,
+   "text": "Gen. r. c. 19 בישוב דעת באת עליו, eig. mit ruhiger Ueberlegung. Die der Ewa in den Mund gelegte Argumentation beruht auf dem Worte עמה des Textes, welches andeutet, daß Ewa auf die Unzertrennlichkeit seines Schicksals von dem ihrigen hinwies."
+  },
+  {
+   "marker": "^{561_1})",
+   "page": 561,
+   "text": "Sanh. 29 a, zur Erhärtung eines von S. b. N. im Namen <i>Jonathan</i>'s gelehrten Satzes: מנין שאין טוענין למסית מנחש הקדמוני."
+  },
+  {
+   "marker": "^{561_2})",
+   "page": 561,
+   "text": "Gen. r. c. 82; s. oben S. 299, unter Anm. 2."
+  },
+  {
+   "marker": "^{561_3})",
+   "page": 561,
+   "text": "Pesikta 120 a Gen. r. c. 100 Ende. Der Spruch lautet in der berichtigten Form: אתון גופא ואנא רישא אין אזיל גופא מה רישא טב."
+  },
+  {
+   "marker": "^{562_1})",
+   "page": 562,
+   "text": "Tanch. כי תשא g. Ende. In Exod. r. c. 44 g. Anf. etwas ausführlicher von <i>Acha</i> (Trad. <i>Abin</i>.)"
+  },
+  {
+   "marker": "^{562_2})",
+   "page": 562,
+   "text": "Lev. r. c. 14 g. Anf. In Gen. r. c. 8 g. Anf. wird Simlai ein anderer Ausspruch hierüber zugeschrieben: Sowie bei der Aufforderung zum Preise Gottes (Ps. 148) der Mensch nach den Thieren genannt ist, so folgt auch seine Erschaffung nach der der Thiere."
+  },
+  {
+   "marker": "^{562_3})",
+   "page": 562,
+   "text": "Lev. r. c. 19 g. E. צער גדול נתן הקב\"ה לאשה זו שמאחר שמשמרת . . . והתורה קוראה אותה נדה. Der Schlußsatz והתורה . . ist als Frage aufzufassen. In דוה liegt der Begriff des צער גדול (vgl. דוים וסחופים oben S. 456, A. 3)."
+  },
+  {
+   "marker": "^{562_4})",
+   "page": 562,
+   "text": "Sota 14 a דרש ר\"ש, nach dem oben <a r=\"here:559_3\">S. 559, Anm. 3</a> gebrachten Satze. Die einzelnen Ausdrücke in Jes. 53, 12 werden dann einzeln auf Moses gedeutet."
+  },
+  {
+   "marker": "^{562_5})",
+   "page": 562,
+   "text": "Midr. Sam. c. 9. In b. Makkoth 10 a wird Simlai (ר\"ש דרש) eine Deutung der Worte מזרחה שמש zugeschrieben, welche anderwärts <i>Jose</i> b. <i>Chanina</i>'s Namen trägt, s. oben <a r=\"here:435_3\">S. 435, Anm. 3</a>."
+  },
+  {
+   "marker": "^{562_6})",
+   "page": 562,
+   "text": "Jer. Taanith 65 d, j. Megilla 72 c: א\"ר שמליי דיבורא אמר ליה ובדברך עשיתי ובדבורך עשיתי. Aus דיבורא ist דיבירא geworden und diese leichte Corruptel bewirkte, daß man das Wort zum vorhergehenden Namen zog; In Koh. r. zu 3, 14 ist daraus geworden א\"ר שמלאי דברויירא. Pes. r. c. 24 (125 b) hat richtig דיבורא אמר ליה. Ebenso Sch. tob zu Ps. 27, 5 (ed. Buber), wo שמלאי in שמואל corrumpirt ist. Lev. r. c. 22 g. E. dafür הקדוש ברוך הוא אמר ליה. Tanch. נשא (B. 31) anonym: על פי הגבורה; Num. r. c. 14 g. Anf. אמר הקב\"ה אני הוא שאמרתי לו. <i>Frankel</i>, Mebô 127 a, nennt auf Grund unseres Satzes einen besonderen Amora ר' שמלאי דבירא obwol schon in Seder Haddoroth s. v. das richtige vermuthet ist. S. auch Weiß III, 131, A. 10."
+  },
+  {
+   "marker": "^{563_1})",
+   "page": 563,
+   "text": "Sanh. 98 b (דרש ר\"ש). <i>Sam. Back</i>, Monatsschrift 1880, 71, glaubt für diese auf die unberechtigten Herbeiwünscher des „Tages des Herrn“ angewendete Fabel einen „polemischen Hintergrund“ — gegen das Christenthum — annehmen zu dürfen. Jedenfalls ist, wie schon <i>Raschi</i> erklärt, unter dem erwarteten Licht das der messianischen Zeit zu verstehen, welches herbeizuwünschen die Völker der Welt keine Ursache haben. Eine spezielle Beziehung auf das Christenthum liegt dem Satze fern."
+  },
+  {
+   "marker": "^{563_2})",
+   "page": 563,
+   "text": "Schir r. z. St., Num. r. c. 11 (§ 3): ר\"ש פתר קרייא במשמרות. S. <i>Jochanan</i>'s Deutung, oben S. 315."
+  },
+  {
+   "marker": "^{563_3})",
+   "page": 563,
+   "text": "S. oben. S. 512, A. 3."
+  },
+  {
+   "marker": "^{564_1})",
+   "page": 564,
+   "text": "Gen. r. c. 67 ר' שמלאי ואמרי לה ר' אבהו."
+  },
+  {
+   "marker": "^{564_2})",
+   "page": 564,
+   "text": "Sch. tob z. St. ר' אבין אומר ואית דאמרי משמיה דר' שמלאי. Vielleicht ist auch hier ר' אבהו statt ר' אבין zu lesen, da dieser Ausspruch offenbar mit dem vorigen zusammenhängt. Esau (Rom) erhält um seiner Thränen willen den ihm Fülle des Wohlstandes (שלוה in beiden Aussprüchen) sichernden Segen des Vaters. Das ותשקמו des Psalmverses ist wahrscheinlich mit dem השפיע des andern Ausspruches erklärt. — In Sanh. 97 b wird erwähnt, daß Simlai in einer Predigt aus Ps. 80, 6 die Dauer des gegenwärtigen Exils berechnet habe; die Art der Berechnung ist nicht angegeben (s. <i>Raschi</i> z. St.)."
+  },
+  {
+   "marker": "^{564_3})",
+   "page": 564,
+   "text": "Aboda zara 2 a bis 3 b: דרש ר' חנינא בר פפא ואיתימא ר' שמלאי. Diese große, auf Jes. 43, 9 basirende agadische Dichtung ist im Talmud durch größere Erörterungen einzelner Theile derselben unterbrochen. Von diesen Abschweifungen ist in der gegenwärtigen, sonst nur wenig verkürzten Wiedergabe der Dichtung abgesehen worden. Die Pointe derselben geht dahin, daß die heidnischen Völker, sowie sie die noachidischen, der ganzen Menschheit gegebenen Gebote nicht erfüllt haben, auch das geringste der Israel gegebenen Gebote zu erfüllen nicht im Stande wären. Im Vordergrunde der zum Gerichte erscheinenden Völker treten die beiden Weltmächte jener Zeit auf, das römische und persische Reich, die merkwürdigerweise ihre Verdienste um die Civilisation und die Entfaltung ihres Reichthumes und ihrer Macht als Israel und seiner ungestörten Beschäftigung mit der Gotteslehre dienend darstellen. Bezeichnend ist der Umstand, daß Rom sich auf seinen Reichthum, das unter den Sassaniden im 3. Jahrhundert kräftig aufstrebende Persien auf seine Kriegführung beruft."
+  },
+  {
+   "marker": "^{565_1})",
+   "page": 565,
+   "text": "Im Gespräche zwischen den Schülern <i>Akiba</i>'s über die Größe Roms (Sabbath 33 b) rühmt <i>Jehuda</i> b. <i>Ilai</i> ebenfalls (nur noch mit einem Zuge mehr, der hier Persien beigelegt ist): תקנו שווקים תקנו גשרים תקנו מרחצאות. Und mit denselben Worten, wie hier Gott, führt dort <i>Simon</i> b. <i>Jochai</i> diesen Ruhm auf unedle Motive zurück (s. Ag. d. T. II, 73) ת' שווקים להושיב בהן זונות מרחצאות לעדן בהם עצמם גשרים ליטול מהם מכס."
+  },
+  {
+   "marker": "^{565_2})",
+   "page": 565,
+   "text": "Dazu wird S. b. Lakisch's oben S. 390 gebrachter Ausspruch zu Gen. 1, 31 angeführt."
+  },
+  {
+   "marker": "^{566_1})",
+   "page": 566,
+   "text": "Die ersten drei Beispiele gehören zu den noachidischen Geboten Wofür die drei Freunden Hiob's zeugen, ist nicht gesagt; vielleicht für Hiob, als berufenen Vertreter jüdischer Glaubensfestigkeit im Leiden."
+  },
+  {
+   "marker": "^{566_2})",
+   "page": 566,
+   "text": "Das scheint auf Zach. 14, 18 f. zu beruhen."
+  },
+  {
+   "marker": "^{566_3})",
+   "page": 566,
+   "text": "In Pesikta 185 a beginnt der — nicht zum Grundstock dieses Midraschwerkes gehörige — Abschnitt zu Sukkoth mit unserem, dem Talmud entnommenen Stücke, von dem jedoch nur der Anfang gegeben wird. In der „Neuen Pesikta“ (B. H. VI, 50) ist ein Auszug des Ganzen gegeben (Rom zählt unter seine Verdienste auch: ערי חומה), als Autor nur Chanina b. Papa. In Tanch. שופטים Ende (B. 9) ein ähnlicher Auszug, als Autor <i>Chama</i> b. <i>Chanina</i> (s. oben S. 457, A. 4)."
+  }
+ ],
+ "meta": {
+  "section": "16"
+ }
+}
