@@ -488,7 +488,7 @@
    "page": 484,
    "sec": 31,
    "para": 16,
-   "text": "In Exodus 13:10 the Torah hints at the second festival day of later times^{484_2})."
+   "text": "In Exodus 13:10 the Torah hints at the second festival day of later times^{484_2}).{tn:a}"
   },
   {
    "type": "body",
@@ -1347,7 +1347,12 @@
    "text": "<a r=\"Eikhah Rabbah 4:7\">Lamentations Rabbah on the verse</a>."
   }
  ],
- "trans_notes": [],
+ "trans_notes": [
+  {
+   "id": "a",
+   "text": "In vol. III, p. 186, note 4, Bacher corrects this explanation: תניין יומיא does not seem to mean \"the second day\" but to be a call with which people wished one another a repetition of the festival days (\"may the days be repeated\")."
+  }
+ ],
  "meta": {
   "section": "31"
  }

@@ -931,5 +931,73 @@
  {"note": 55, "from": "נתבסם הע׳", "to": "נתבסס הע׳", "why": "read on the scan"},
  {"note": 55, "from": "ומי ביסם את", "to": "ומי ביסס את", "why": "read on the scan"},
  {"note": 28, "from": "Abaji</i>: nach", "to": "Abaji</i>; nach", "why": "read on the scan"}
+],
+"45@1-17": [
+ {"note": 5, "from": "ר׳ יודה בן] ר׳ סימון", "to": "ר׳ יודה בי] ר׳ סימון", "why": "read on the scan"},
+ {"note": 12, "from": "ר׳ סימו[?]", "to": "ר׳ סימון", "why": "by the sense"},
+ {"note": 31, "from": "17 c₃₈", "to": "17 c₃₆", "why": "read on the scan"},
+ {"note": 32, "from": "48 b₉₃[?]", "to": "48 b₂₃", "why": "by the sense"},
+ {"note": 46, "from": "ר׳ לולינום", "to": "ר׳ לולינוס", "why": "read on the scan"},
+ {"note": 61, "from": "סימון[?]", "to": "סימון", "why": "by the sense"},
+ {"note": 63, "from": "אוה״ע", "to": "או״ה", "why": "read on the scan"},
+ {"note": 75, "from": "חדות והרוצות", "to": "חדות וחרוצות", "why": "read on the scan"}
+],
+"45@18-25": [
+ {"para": 7, "from": "(ישוב)", "to": "(ושוב)", "why": "read on the scan"},
+ {"note": 17, "from": "(88 b): Jehuda", "to": "(88 b); Jehuda", "why": "read on the scan"},
+ {"note": 41, "from": "385, 4: <i>Jizchak", "to": "385, 4; <i>Jizchak", "why": "read on the scan"}
+],
+"45@26-35": [
+ {"para": 2, "from": "(בגיא)", "to": "(בגאי)", "why": "read on the scan"},
+ {"para": 2, "from": "בָּא מות", "to": "בָא מוֹת", "why": "read on the scan"},
+ {"note": 3, "from": "ר׳ יהושע:", "to": "ר׳ יהושע;", "why": "read on the scan"},
+ {"note": 10, "from": "48 d₆₆", "to": "48 d₅₆", "why": "read on the scan"},
+ {"note": 10, "from": "הַמַּסּוּ", "to": "הֵמַסּוּ", "why": "read on the scan"},
+ {"note": 37, "from": "Lehnwort: s.", "to": "Lehnwort; s.", "why": "read on the scan"},
+ {"note": 10, "from": "לשון אליוניסטי", "to": "לשון איליוניסטי", "why": "read on the scan"}
+],
+"45@36-41": [
+ {"para": 2, "from": "hin.^{198_2})", "to": "hin.", "why": "read on the scan"},
+ {"para": 2, "from": "geworden.^{198_3})", "to": "geworden.^{198_2})", "why": "read on the scan"},
+ {"para": 3, "from": "hinkommen würde.^{198_4})", "to": "hinkommen würde.^{198_3})", "why": "read on the scan"},
+ {"para": 3, "from": "Provinz Juda^{198_5})", "to": "Provinz Juda^{198_4})", "why": "read on the scan"},
+ {"para": 3, "from": "(Ps. 137, 1).^{198_6})", "to": "(Ps. 137, 1).^{198_5})", "why": "read on the scan"},
+ {"para": 3, "from": "„sind sie wie Hirsche.“", "to": "„sind sie wie Hirsche.“^{198_6})", "why": "read on the scan"},
+ {"note": 34, "from": "ר״י בר ר׳ סימון", "to": "ר״י בי ר׳ סימון", "why": "read on the scan"},
+ {"para": 6, "from": "(וי) [?]", "to": "(וֵי)", "why": "read on the scan"},
+ {"note": 47, "from": "Abda’s", "to": "Adda’s", "why": "read on the scan"},
+ {"note": 12, "from": "שאילולי אלו לא קבלו מלכותי muß gesetzt werden: שאילולי אלו לא קבלו תורתי ומלכותי בסיני;", "to": "שאילולי אלו לא קבלו תורתי ומלכותי בסיני muß gesetzt werden: שאילולי אלו לא קבלו מלכותי;", "why": "read on the scan"},
+ {"para": 6, "from": "übertraffst", "to": "übertrafst", "why": "read on the scan"},
+ {"note": 17, "from": "ר׳ב״ס", "to": "ריב״ס", "why": "read on the scan"}
+],
+"45@42-55": [
+ {"note": 3, "from": "והפרישה לבני", "to": "והפרישה לבנו", "why": "read on the scan"},
+ {"note": 9, "from": "Glossariuma [?]", "to": "Glossariuma", "why": "read on the scan"},
+ {"note": 13, "from": "בר שמעין", "to": "בר שמעון", "why": "read on the scan"},
+ {"note": 15, "from": "ארננטין", "to": "ארגנטין", "why": "read on the scan"},
+ {"note": 23, "from": "c. I (2)", "to": "c. 1 (2)", "why": "read on the scan"},
+ {"note": 26, "from": "רואָה כנחלת [?]", "to": "רואָהּ כגחלת", "why": "read on the scan"},
+ {"note": 26, "from": "בנה׳", "to": "בגח׳", "why": "read on the scan"},
+ {"note": 59, "from": "weiter: אל ר״י", "to": "weiter: עאל ר״י", "why": "read on the scan"}
+],
+"47@17-20": [
+ {"para": 2, "from": "וינחהו", "to": "ויניחהו", "why": "read on the scan"},
+ {"para": 2, "from": "גָּנַן[?]", "to": "הָגֵן", "why": "read on the scan"},
+ {"note": 3, "from": "וַיְנַחֵהוּ[?]", "to": "וַיְנִיחֵהוּ", "why": "read on the scan"},
+ {"note": 3, "from": "</i> וינחהו", "to": "</i> ויניחהו", "why": "read on the scan"},
+ {"note": 4, "from": "מניהון", "to": "מנייהון", "why": "read on the scan"},
+ {"para": 2, "from": "מֻרְאֶה", "to": "מָרְאֶה", "why": "read on the scan"},
+ {"note": 25, "from": "c. 86 g. E.", "to": "c. 80 g. E.", "why": "read on the scan"},
+ {"note": 39, "from": "ובזרוע, ובמוראים, ובמופתים", "to": "ובמופתים, ובמוראים, ובזרוע", "why": "read on the scan"},
+ {"note": 48, "from": "כתוב ברזלי (so", "to": "כתוב ברזלי ברזלי (so", "why": "read on the scan"},
+ {"note": 48, "from": "ח׳ פ׳", "to": "ה׳ פ׳", "why": "read on the scan"},
+ {"para": 3, "from": "Bote.^{257_2}", "to": "Bote.^{257_3}", "why": "read on the scan"},
+ {"para": 3, "from": "24).^{257_3}", "to": "24).^{257_4}", "why": "read on the scan"},
+ {"para": 3, "from": "thun.^{257_4}", "to": "thun.^{257_5}", "why": "read on the scan"},
+ {"para": 3, "from": "erfüllt.^{257_5}", "to": "erfüllt.^{257_6}", "why": "read on the scan"},
+ {"para": 3, "from": "Gott.^{257_6}", "to": "Gott.^{257_7}", "why": "read on the scan"},
+ {"para": 4, "from": "beschäftigten.^{257_7}", "to": "beschäftigten.^{257_8}", "why": "read on the scan"},
+ {"para": 4, "from": "die nur^{257_8}) [p. 258]", "to": "die nur [p. 258]", "why": "read on the scan"},
+ {"drop_notes": [44], "why": "not a footnote of the print"}
 ]
 }
